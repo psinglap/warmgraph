@@ -76,7 +76,7 @@ Code's `/schedule`) and fill the `{{PLACEHOLDERS}}`. Details: [claude-routines/]
 | 05 | [Today's posts check](claude-routines/05-todays-posts-check.md) | 13:30 · 18:30 | Rewrites only the 📅 block of the morning digest: posted, missed, failed |
 | 06 | [dev.to publisher](claude-routines/06-devto-publisher.md) | 09:12 | Publishes a saved dev.to draft on its day, only with `[APPROVED]` in Notes |
 | 07 | [Reddit removal watcher](claude-routines/07-reddit-removal-watcher.md) | 08:40 · 16:40 | Detects removed posts, explains why, queues retries when the account is ready |
-| 08 | [Daily profile builder](claude-routines/08-daily-profile-builder.md) | 05:23 | Daily Reddit / Stack Overflow reputation tasks with drafts; releases paused posts |
+| 08 | [Daily profile builder](claude-routines/08-daily-profile-builder.md) | 05:23 | Daily Reddit and Stack Overflow questions worth answering, with drafts |
 
 Safety rules every routine follows: read-only on social platforms, drafts only, nothing public without a person's
 approval, one Slack message per day per digest (later runs edit it), and every write mirrored to Notion.

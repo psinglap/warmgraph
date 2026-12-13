@@ -10,7 +10,7 @@ Times are suggested crons in **UTC**, written for a team in UTC-4. Shift them to
 
 | # | Routine | Schedule (UTC) | What it does | Writes to |
 |---|---|---|---|---|
-| 08 | [Daily profile builder](08-daily-profile-builder.md) | `23 9 * * *` · daily 09:23 | Prepares today's Reddit and Stack Overflow to-dos for building account reputation: fresh questions with draft comments, suggested-edit candidates; releases paused posts when the account is ready | Notion Channel Posts (to-do rows only) |
+| 08 | [Daily profile builder](08-daily-profile-builder.md) | `23 9 * * *` · daily 09:23 | Prepares today's Reddit and Stack Overflow to-dos for building account reputation: fresh questions with draft comments, suggested-edit candidates | Notion Channel Posts (to-do rows only) |
 | 01 | [Morning engagement digest](01-morning-engagement-digest.md) | `0 10 * * *` · daily 10:00 | Refreshes stats on every platform, logs daily totals and changes, posts the morning digest (image card + text) | Notion Channel Posts, Engagement Log, Digest preview; **1 Slack message** |
 | 02 | [Live signals digest](02-live-signals-digest.md) | `30 10 * * *` · daily 10:30 | Searches Hacker News, Reddit, Stack Overflow, GitHub, dev.to and YouTube for the phrases in your Signal tags database, saves the best conversations with draft replies, watches competitors | Notion Live signals; **1 Slack message** |
 | 03 | [Developer problems](03-developer-problems.md) | `0 11 * * *` · daily 11:00 | Groups signals into developer problems, detects when a problem's blog and code go live, collects open threads about it and drafts comments for review | Notion Problems & use cases, Problem threads; **1 Slack message, only when something changed** |
