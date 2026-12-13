@@ -4,7 +4,7 @@
 
 Warmgraph finds the people already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
 dev.to, YouTube, X and LinkedIn, and helps you answer with something honest and genuinely useful.
-Claude does the searching, drafting, publishing and reporting; a person approves every word. Free and open source.
+Claude does the searching, drafting, publishing and reporting; a person approves every word. Tried and tested with 10+ customers. Free and open source.
 
 🌐 **Website:** https://psinglap.github.io/warmgraph/ · 📋 **Notion template:** [duplicate it](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242) ·
 💬 **Slack digest:** [slack-digest/](slack-digest/) · 🤖 **Routines:** [claude-routines/](claude-routines/) ·
@@ -130,7 +130,7 @@ You bring your own accounts and keys. No credentials, data or company informatio
 
 ## Try it yourself
 
-**Results for customers**
+**Tried and tested with 10+ customers**
 
 | 200+ | 25% | 10x | 4x |
 |:---:|:---:|:---:|:---:|
