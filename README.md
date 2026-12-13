@@ -10,13 +10,7 @@ Claude does the searching, drafting, publishing and reporting; a person approves
 💬 **Slack digest:** [slack-digest/](slack-digest/) · 🤖 **Routines:** [claude-routines/](claude-routines/) ·
 💻 **Laptop job:** [laptop-job/](laptop-job/)
 
-> **How Warmgraph thinks about pre-sales**
-> - **Your positioning, told straight, is the whole job.** No sales script, no pitch deck voice.
-> - **Earn trust first; pipeline follows.** A credible answer today beats a pushy one that gets ignored.
-> - **Start from what they need, not what you sell.** Read their setup, their words, their deadline, then help.
->
-> So posts go out only when the proof (blog, doc, repo) is live, Honest-only tags never pitch, replies help first,
-> benchmarks show where you lose, and a person approves everything public.
+> **No pitch. Just help, told honestly.** Positioning, told straight · trust before pipeline · their need, not your pitch.
 
 <p align="center"><img src="docs/assets/loop.svg" alt="Warmgraph loop: 0 Map the market, 1 Listen, 2 Find, 3 Draft, 4 Approve (a person), 5 Publish, 6 Report, and engagement loops back to the tags" width="100%"></p>
 
