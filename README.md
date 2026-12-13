@@ -12,8 +12,8 @@ Claude does the searching, drafting, publishing and reporting; a person approves
 
 <p align="center"><img src="docs/assets/integrations.svg" alt="Listens on Reddit, Hacker News, Stack Overflow, GitHub, dev.to, YouTube, X, LinkedIn. Works with Slack, Notion, Claude." width="100%"></p>
 
-> *"Ironically, pre-sales isn't a sales skill. It's telling your positioning as honestly as you can, caring more about credibility
-> than the close, and seeing the problem the way your customer sees it."*
+> *"Ironically, pre-sales isn't a sales skill. It's telling your positioning as honestly as you can, figuring out what your customer actually wants,
+> and caring more about credibility than the close."*
 
 <p align="center"><img src="docs/assets/loop.svg" alt="Warmgraph loop: 0 Map the market, 1 Listen, 2 Find, 3 Draft, 4 Approve (a person), 5 Publish, 6 Report, and engagement loops back to the tags" width="100%"></p>
 
