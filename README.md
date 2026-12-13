@@ -2,7 +2,7 @@
 
 **Problem-first pre-sales customer engagement.** Build trust by understanding what your customers actually need.
 
-Warmgraph finds the people already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
+Warmgraph finds the customers already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
 dev.to, YouTube, X and LinkedIn, and helps you answer with something honest and genuinely useful.
 Claude does the searching, drafting, publishing and reporting; a person approves every word. Tried and tested with 10+ customers. Free and open source.
 
