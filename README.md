@@ -33,7 +33,9 @@ Warmgraph is not affiliated with any project named here. The blog is an outline 
 
 ## 📋 The Notion board
 
-[Duplicate the template](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242), or build it from the schema in [notion-template/](notion-template/README.md).
+<a href="https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242"><img src="docs/assets/notion-board.png" alt="The Warmgraph Content Hub template in Notion" width="560"></a>
+
+**➡️ [Copy the board to your Notion](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242)**: open it, click **Duplicate** at the top right, pick your workspace. Or build it from the schema in [notion-template/](notion-template/README.md).
 
 | Board | What's on it | Who writes |
 |---|---|---|
@@ -114,17 +116,6 @@ install steps: [laptop-job/](laptop-job/README.md). What it does, in order:
 | [`github-actions/`](github-actions/) | Stats, engagement log, digest previews and posting without a Claude plan |
 | [`app/`](app/) | The Warmgraph app: enter a URL, watch the market map agents run (FastAPI, Postgres, Next.js, Chrome extension, MCP) |
 | [`docs/`](docs/) | The website (GitHub Pages) |
-
-## Status
-
-| Part | Status | Notes |
-|---|---|---|
-| Notion board, Playbook, Slack digest | ✅ Ready | Ran daily in production for weeks (140+ conversations triaged, 140+ posts tracked on 9 platforms) before being made generic |
-| Claude routines | ✅ Ready | Fill placeholders, run each once with `DRY_RUN` |
-| Laptop job | ✅ Ready (macOS) | Needs Chrome logged in to X and LinkedIn, laptop awake |
-| GitHub Actions version | ✅ Ready | Reddit and dev.to / Hashnode posting; LinkedIn, X, YouTube via a scheduler tool |
-| Skills, GTM phases | ✅ Ready | Bring your own customer profile |
-| Warmgraph app | 🧪 Beta | 125 backend tests pass, web type-checks; runs locally, deploy files included |
 
 ## Get started
 
