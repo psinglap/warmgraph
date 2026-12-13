@@ -1,0 +1,28 @@
+{
+ "_note": "Shape of one person row (placeholder values; fill from public data only). seg = build | contrib | eng | alum | voice. li_conf = self (listed on their own GitHub, shown with a tick) | match (name + current company on LinkedIn) | probable | '' (show a prefilled Search LinkedIn link). Never store emails or drafts here; they belong in the CRM.",
+ "person": {
+  "login": "example-dev",
+  "name": "Jane Example",
+  "company": "Acme Stream",
+  "role": "CTO",
+  "seg": "build",
+  "target": "Acme Stream",
+  "did": "Runs <product> in production in Acme Stream's internal platform; filed #1234 and #1235. Author of a book on <category>.",
+  "next": "Fix their two issues first, then a design-partner call and a joint case study.",
+  "loc": "City, Country",
+  "followers": 400,
+  "li": "https://www.linkedin.com/in/example-profile/",
+  "li_conf": "self",
+  "x": "",
+  "bsky": "https://bsky.app/profile/example.com",
+  "site": "https://example.com"
+ },
+ "contact_first": ["<up to 10 logins, in order>"],
+ "segments": {
+  "build": "Builds on <product>",
+  "contrib": "Contributor",
+  "eng": "Engineer at a target",
+  "alum": "Alum, can refer",
+  "voice": "Voice"
+ }
+}

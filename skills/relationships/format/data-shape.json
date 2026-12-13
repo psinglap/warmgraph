@@ -1,0 +1,25 @@
+{
+ "_note": "Shape of the warm-network match per account. Placeholder values only: real connection names come from team members' private exports and never go into this repo. Only counts and the top people per account reach the market map; raw exports are never published.",
+ "connections": {
+  "<Account name>": {
+   "t": 4,
+   "<member A initial>": 0,
+   "<member B initial>": 4,
+   "people": [
+    ["<Name>", "<Title as exported>", "<owning team member>", "<LinkedIn URL>"]
+   ]
+  }
+ },
+ "match_rules": {
+  "alias_patterns": {"<Account name>": ["<regex, anchored for short names, e.g. ^acme>", "<subsidiary or old name>"]},
+  "seniority": [
+   [1, "cto|chief technology|chief technical|cpto|chief architect|chief data|cdo|cio|chief information"],
+   [2, "evp|svp|vice president|vp|head of|general manager|gm"],
+   [3, "director|distinguished|fellow"],
+   [4, "principal|staff|architect|senior manager|engineering manager|lead"]
+  ],
+  "technical_title": "engineer|engineering|platform|data|infra|architect|technology|tech|sre|reliability|devops|cloud|backend|software|systems|ml|ai|developer|<category word>|product",
+  "keep_top_per_account": 8,
+  "flags": ["known to more than one team member", "account with no path"]
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "axes": {"x": {"name": "<axis 1, e.g. latency budget>", "unit": "<unit>", "scale": "log"}, "y": {"name": "<axis 2, e.g. retention>", "unit": "<unit>", "scale": "log"}},
+  "zones": [{"label": "<PRODUCT> WINS · <range>", "x": [0, 0], "y": [0, 0], "kind": "own"}, {"label": "<other family>", "x": [0, 0], "y": [0, 0], "kind": "other", "dashed": false}],
+  "lanes": {
+    "now": ["Pitch now", "<why it fits today>"],
+    "dp": ["With a design partner", "<what a buyer will want first>"],
+    "<roadmap-key>": ["With <roadmap item>", "<what moves over once it ships>"],
+    "no": ["Works alongside", "<who owns the core; what the product carries>"]
+  },
+  "usecases": [{
+    "key": "inv", "name": "<plain name>", "lane": "now|dp|<roadmap-key>|no",
+    "budget_text": "~100 ms", "retention_text": "~3 days", "x": 120, "y": 66,
+    "needs_missing_feature": false, "result": "win|contested|other",
+    "job": "<first sentence shown in the row>. <rest shown when expanded>",
+    "includes": ["<sub-workload>"], "industries": ["<industry>"],
+    "budget_source": "<url or 'practitioner norm'>"
+  }],
+  "note": "Budgets come from published sources where they exist: <list>. The others are practitioner norms. <Where older data goes>."
+}

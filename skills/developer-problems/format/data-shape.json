@@ -1,0 +1,106 @@
+{
+ "_note": "Shape of one problem row (placeholder values). Answer text and proof chips are stored per problem id alongside.",
+ "problem": {
+  "id": "resource",
+  "name": "<Problem name, as users say it>",
+  "gh": 700,
+  "open": 130,
+  "eng": 450,
+  "trend": [
+   [
+    2022,
+    90
+   ],
+   [
+    2023,
+    95
+   ],
+   [
+    2024,
+    80
+   ],
+   [
+    2025,
+    50
+   ],
+   [
+    2026,
+    45
+   ]
+  ],
+  "status": "Solved today",
+  "so": 75,
+  "soUn": 35.0,
+  "hn": {
+   "stories": 25,
+   "comments": 170
+  },
+  "level": {
+   "github": "HIGH",
+   "so": "LOW",
+   "hn": "MED",
+   "reddit": "LOW",
+   "devto": "LOW",
+   "talks": "not measured"
+  },
+  "ex": [
+   {
+    "t": "<example issue title>",
+    "u": "https://github.com/example-org/example-client/issues/1234",
+    "r": 0,
+    "c": 11,
+    "d": "2026-01-20"
+   },
+   {
+    "t": "<example issue title>",
+    "u": "https://github.com/example-org/example-repo/issues/567",
+    "r": 2,
+    "c": 10,
+    "d": "2022-04-08"
+   }
+  ],
+  "langs": [
+   "C/C++",
+   ".NET",
+   "Go"
+  ]
+ },
+ "answer": {
+  "id": "resource",
+  "answer": "<how the product handles it, one sentence>",
+  "proof": "<what was measured, or 'hold until numbers exist'>",
+  "action": "<what to do next, e.g. share numbers in threads with disclosure>"
+ },
+ "proof_chips": [
+  [
+   "Blog",
+   "<title>",
+   "<url>"
+  ],
+  [
+   "Doc",
+   "<title>",
+   "<url>"
+  ],
+  [
+   "Code",
+   "<title>",
+   "<url>"
+  ],
+  [
+   "Preview",
+   "<title>",
+   "<url>"
+  ],
+  [
+   "Why it matters",
+   "<hover>",
+   "<url>"
+  ],
+  [
+   "Posts",
+   "<platforms>",
+   "<url>"
+  ]
+ ]
+}

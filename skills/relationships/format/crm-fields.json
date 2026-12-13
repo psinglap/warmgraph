@@ -1,0 +1,44 @@
+{
+ "_note": "CRM field template for loading a market map's people and companies. Field names are generic; the CRM's own standard fields (name, job title, email, LinkedIn, X, company link) are used where they exist and custom attributes are added for the rest. Values shown are types or allowed options, never real records.",
+ "people": {
+  "standard": ["name", "job_title", "email_addresses (work first, personal secondary)", "linkedin", "twitter", "company (current, record link)", "primary_location"],
+  "custom": {
+   "github": "url",
+   "github_followers": "number",
+   "bluesky": "url",
+   "website": "url",
+   "location_listed": "text (as published)",
+   "relationship": "select: builds on product | contributor | engineer at a target | alum, can refer | voice",
+   "what_they_built": "long text, also written as a note on the person",
+   "first_step": "text",
+   "target_account": "record link → companies (separate from current company)",
+   "linkedin_match": "select: self-listed | matched | probable | not found",
+   "contact_first": "checkbox",
+   "lead_source": "select: <market map name>"
+  }
+ },
+ "companies": {
+  "standard": ["name", "domains (match key)", "linkedin (verify auto-enrichment)"],
+  "custom": {
+   "priority": "select: P1 | P2 | P3",
+   "market_map_role": "select: target account | builder company | community company",
+   "industry": "select",
+   "country": "select",
+   "category_stack": "long text (stack evidence with source)",
+   "tech_leader": "text (name, title, V/P/U)",
+   "pitch": "long text",
+   "pitch_use_case": "text",
+   "one_slide_pitch": "url",
+   "trial_kit": "url",
+   "kit_repo": "url"
+  },
+  "notes": "One note per company: 'Public signals (<market map name>)' with type, text, URL, month"
+ },
+ "view": {"columns": ["relationship", "what_they_built", "job_title", "company", "target_account", "first_step", "contact_first"]},
+ "gotchas": [
+  "Domain auto-enrichment can attach a same-name company (wrong LinkedIn, size, logo): verify every company and clear wrong values.",
+  "Synced mailboxes auto-create people; reconcile counts against the source list.",
+  "Upsert/update responses can be very large; batch writes and read back a sample to verify.",
+  "Logos may not be writable via API; flag for manual fix."
+ ]
+}

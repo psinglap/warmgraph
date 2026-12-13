@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Warmgraph",
+  "version": "0.1.0",
+  "description": "Finds conversations on X and LinkedIn and reads your Luma events for your Warmgraph inbox, using your own logged-in browser. Read-only: it never posts, likes or follows.",
+  "permissions": ["alarms", "storage", "tabs", "scripting"],
+  "host_permissions": ["https://x.com/*", "https://www.linkedin.com/*", "https://api.luma.com/*", "http://localhost:8000/*", "https://*.warmgraph.app/*"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "action": {"default_popup": "popup.html", "default_title": "Warmgraph"}
+}

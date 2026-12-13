@@ -1,0 +1,12 @@
+{
+  "anchors": [{"value": "<N>%+", "label": "of Fortune 100 companies already run <category> on <incumbent>", "source": "<site or filing>, checked <date>"}],
+  "momentum": [{"name": "<repo>", "stars": 0, "growth_12m_pct": 0, "own": false}],
+  "downloads": [{"package": "<name> · <registry>", "monthly": 0, "kind": "competitor|own|unmaintained", "last_release": "<date>"}],
+  "own_growth": {
+    "stars": [["<date>", 0]],
+    "milestones": [["<date>", "<label, e.g. TLP>"]],
+    "facts": [{"label": "Community", "series": "~a → ~b members"}, {"label": "Registry downloads", "series": "a → b → c", "tooltip": "<what it means>"}, {"label": "Unique authors per 6 months", "series": "a → b"}]
+  },
+  "channels": [{"name": "<channel>", "type": "Forum|Chat|Conference", "audience": 0, "holder": "neutral|incumbent|competitor|own", "source": "<url>", "date": "<date>"}],
+  "sources_pulled": "<date>"
+}

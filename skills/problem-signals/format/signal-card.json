@@ -1,0 +1,34 @@
+{
+  "_note": "Shapes only. Example values are placeholders; copy the shape, never the values. Store tags and items in any notes DB or table (e.g. Notion); no IDs belong here.",
+  "tag": {
+    "tag": "<Problem tag>",
+    "group": "Pain",
+    "_groups": ["Us", "Pain", "Switching", "Use cases", "Tech", "Moments"],
+    "phrases": ["<phrase users write>", "<incumbent> <symptom>", "<tool name>", "<symptom> monitoring"],
+    "exclude": [],
+    "platforms": ["X", "LinkedIn", "Reddit", "Hacker News", "Stack Overflow", "GitHub", "dev.to / Hashnode", "YouTube"],
+    "priority": "High | Medium | Low",
+    "honest_only": false,
+    "active": true,
+    "matching_page": "<public blog / doc / code URL for this problem>"
+  },
+  "signal_item": {
+    "signal": "<short plain summary of the conversation>",
+    "platform": "X | LinkedIn | Reddit | Hacker News | Stack Overflow | GitHub | dev.to / Hashnode | YouTube",
+    "link": "<url of the post, issue or question>",
+    "author": "<handle>",
+    "followers": 0,
+    "engagement": "3 upvotes · 4 comments · r/<subreddit>",
+    "posted": "<original timestamp>",
+    "found": "<date of the run>",
+    "tags": ["<Problem tag>"],
+    "relevance": "High | Medium",
+    "why": "<one line on why it matters to the company>",
+    "suggested_action": "Reply | Quote | Like | Answer | Skip",
+    "draft_reply": "<human, step-by-step reply matched to the post and platform>",
+    "our_link": "<public matching page URL, or empty; never on Reddit or Stack Overflow replies>",
+    "status": "New | Drafted | Engaged | Skipped",
+    "engaged_on": "<date the team moved it to Engaged>"
+  },
+  "lifecycle": "New -> Drafted -> Engaged; New older than 3 days -> Skipped (expired); a person's moves are never changed by the run"
+}

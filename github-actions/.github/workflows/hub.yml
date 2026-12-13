@@ -1,0 +1,59 @@
+name: Content Hub automation
+
+on:
+  schedule:
+    - cron: "0 10 * * *"         # 06:00 local (UTC cron: adjust)  stats + engagement log + Daily engagement & Due today previews
+    - cron: "0 13,17,21 * * *"   # 09:00 / 13:00 / 17:00 local  post APPROVED Reddit / dev.to / Hashnode cards
+    - cron: "0 22 * * *"         # 18:00 local (UTC cron: adjust)  Live today preview
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "stats | post | live"
+        required: true
+        default: stats
+      dry_run:
+        description: "1 = print writes instead of making them"
+        required: false
+        default: "1"
+
+concurrency:
+  group: content-hub
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick job
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "job=${{ inputs.job }}" >> "$GITHUB_OUTPUT"
+            echo "dry=${{ inputs.dry_run }}" >> "$GITHUB_OUTPUT"
+          else
+            case "${{ github.event.schedule }}" in
+              "0 10 * * *") echo "job=stats" >> "$GITHUB_OUTPUT" ;;
+              "0 13,17,21 * * *") echo "job=post" >> "$GITHUB_OUTPUT" ;;
+              "0 22 * * *") echo "job=live" >> "$GITHUB_OUTPUT" ;;
+            esac
+            echo "dry=0" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Run
+        env:
+          COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          SLACK_CHANNEL: ${{ vars.SLACK_CHANNEL }}
+          TIMEZONE: ${{ vars.TIMEZONE }}
+          NOTION_CHANNEL_POSTS_DB: ${{ vars.NOTION_CHANNEL_POSTS_DB }}
+          NOTION_ENGAGEMENT_LOG_DB: ${{ vars.NOTION_ENGAGEMENT_LOG_DB }}
+          NOTION_DIGEST_PREVIEW_DB: ${{ vars.NOTION_DIGEST_PREVIEW_DB }}
+          GA4_PROPERTY: ${{ vars.GA4_PROPERTY }}
+          GITHUB_ORG: ${{ vars.GITHUB_ORG }}
+          WEBSITE_DOMAIN: ${{ vars.WEBSITE_DOMAIN }}
+          DEVTO_TAGS: ${{ vars.DEVTO_TAGS }}
+          DRY_RUN: ${{ steps.pick.outputs.dry }}
+        run: python hub.py "${{ steps.pick.outputs.job }}"

@@ -1,0 +1,14 @@
+{
+  "tiles": [{"big": "<N>×", "label": "lower p99 latency than <incumbent>", "detail": "<product value> vs <incumbent value>", "source": "<url>", "label_type": "VENDOR|INDEP|COMPETITOR-RUN"}],
+  "board": {
+    "metric": "published p99 latency (ms)",
+    "zones": [{"label": "<WINNING ZONE · UNDER X>", "max": 0}, {"label": "<SLOW ZONE>", "min": 0}],
+    "attribute_columns": ["RUNTIME", "STORAGE", "<INCUMBENT> API", "LICENCE"],
+    "rows": [{"vendor": "<name>", "lo": 0, "hi": 0, "own": false, "attrs": [["<text>", "strength|trade-off|gap"]], "source": "<url>", "date": "<date>", "conditions": "<hardware, payload, settings>"}]
+  },
+  "heatmap": {
+    "industries": ["Banks", "Trading & crypto", "Commerce", "Media & live", "Gaming & betting", "Adtech", "Telecom", "IoT & energy", "AI & observability"],
+    "rows": [{"vendor": "<name>", "levels": ["H", "M", "L", "-"], "geography": "<region note>", "logo_sources": ["<url>"]}]
+  },
+  "source_note": "Sources are vendor benchmarks and docs: <list>. Each vendor tests on its own hardware and settings."
+}

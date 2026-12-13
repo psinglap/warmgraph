@@ -1,0 +1,27 @@
+{
+  "_note": "Shape of <cloud>-vm/results/<profile>/summary.json. Every public number is read from 'combined' (median of N) by the page generator, never typed by hand.",
+  "run_url": "relative link to the one-command runner",
+  "run_label": "e.g. gcp-vm/run-gcp.sh",
+  "where": "cloud, zone, 'a server VM and a separate client VM per test'",
+  "repetitions": 3,
+  "env": {
+    "server_image_digest": "image@sha256:...", "server_version": "x.y.z",
+    "stack_commit": "pinned commit", "sdk_version": "x.y.z", "language_version": "3.12",
+    "server_cpus": "2,3", "server_memory_limit": "2g", "client_cpus": "0-3",
+    "host_cpu": "model", "host_cores": 4
+  },
+  "per_repetition": {
+    "rep-1": {
+      "status": { "<test>_<role>": "passed" },
+      "server_state": { "<test>": { "oom_killed": false, "restart_count": 0 } },
+      "idle": { "server_rss_mib": 0.0, "server_cpu_pct": 0.0 },
+      "<test_a>": { "<variant>": { "client_rss_peak_mib": 0.0, "server_rss_peak_mib": 0.0, "records": 0, "missing": 0, "duplicates": 0 } },
+      "<test_b>": { "client_rss_before_median_mib": 0.0, "client_rss_after_peak_mib": 0.0, "growth_after_mib_per_hour": 0.0, "failed_writes": 0, "missing": 0, "duplicates": 0 },
+      "<test_c>": { "server_rss_steady_mib": 0.0, "restarts": { "graceful": {}, "crash": {} }, "missing_confirmed": 0 }
+    }
+  },
+  "combined": {
+    "status": { "<test>_<role>": ["passed", "passed", "passed"] },
+    "<test>": { "<metric>": { "median": 0.0, "min": 0.0, "max": 0.0, "n": 3 } }
+  }
+}

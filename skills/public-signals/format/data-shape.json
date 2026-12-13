@@ -1,0 +1,50 @@
+{
+  "_note": "Shapes only. Example values are placeholders; copy the shape, never the values.",
+  "account_signal": {
+    "_fields": "[type, text, url, month]; type is one of the signal types below; month is YYYY-MM or empty when the source has no date",
+    "types": [
+      "migration",
+      "blog",
+      "talk",
+      "job",
+      "github",
+      "<tech> (tech affinity, e.g. the product's language)",
+      "news",
+      "<oss> (direct mention of the product or its OSS project)",
+      "hn",
+      "reddit"
+    ],
+    "example": [
+      "blog",
+      "Cloud-provider blog (co-written with Acme Stream engineers) describes all order events flowing through <incumbent> topics, with p99 latency tracked.",
+      "https://example.com/blog/how-acme-stream-powers-search",
+      "2026-08"
+    ]
+  },
+  "chip_labels": {
+    "blog": "Eng blog",
+    "talk": "Talk",
+    "github": "GitHub",
+    "hn": "Hacker News",
+    "reddit": "Reddit",
+    "job": "Job post",
+    "migration": "Migration",
+    "<tech>": "<Tech>",
+    "<oss>": "<OSS project>",
+    "news": "News"
+  },
+  "competitor_watch_item": {
+    "company": "<Competitor>",
+    "topic": "<launch or post title>",
+    "url": "<link to the post or blog>",
+    "where": "X and LinkedIn",
+    "date": "<D Mon>",
+    "what_it_says": "claims <metric> of <value> on <their setup>",
+    "engagement": "1 like each"
+  },
+  "competitor_watch_block": {
+    "summary": "<one line summing up the day>",
+    "items": "up to 4 competitor_watch_item",
+    "so_what": "<one honest line on what it means for the product>"
+  }
+}

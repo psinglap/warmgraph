@@ -1,0 +1,26 @@
+<org>/use-cases-internal            (private review repo; one PR per use case)
+└── <use-case-name>/                named for the use case, not the problem id
+    ├── README.md                   ONE readme: status note, problems table, results (median of N),
+    │                               charts, how it measures, run it, good to know, files
+    ├── AGENTS.md                   how a coding agent runs the tests
+    ├── .claude/skills/<use-case-name>/SKILL.md   step-by-step run for Claude Code
+    ├── requirements.txt
+    ├── run.sh                      runs every test on the client VM against the server VM
+    ├── <tests>/                    one script per problem + sampler + merge/summarize/charts
+    │   ├── <test_a>.py  <test_b>.py  <test_c>.py
+    │   ├── sampler.py              per-second memory/CPU from /proc and cgroup
+    │   ├── merge.py  summarize.py  charts.py   results tables, summary.json, charts
+    │   └── common.py
+    ├── <cloud>-vm/                 the one published environment (e.g. gcp-vm/)
+    │   ├── run-<cloud>.sh          one command: create VMs, run, collect, delete VMs
+    │   ├── setup-vm.sh  server-up.sh  collect.py
+    │   └── results/<profile>/      e.g. sized-2g/
+    │       ├── README.md           full tables with median, min, max
+    │       ├── summary.json        see results-shape.json
+    │       ├── charts/*.png|svg
+    │       └── rep-1/ rep-2/ rep-3/   raw evidence per repetition (json, samples.csv, events.jsonl)
+    └── stack/                      server settings used (limits, sizing, data disk)
+
+Not in the repo: social post drafts, why-it-matters brief, engineering issues,
+results from environments not being reported (e.g. shared CI runners).
+At go-live the folder moves to <org>/use-cases (public); blog and doc links are updated then.

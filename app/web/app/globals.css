@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ───────── Brand tokens: Midnight Violet + Lemon Lime ───────── */
+:root {
+  --bg: #f6f1fa;
+  --surface: #ffffff;
+  --surface-2: #f0eaf6;
+  --surface-3: #e7dff0;
+  --border: #ebe3f3;
+  --border-strong: #dbd0ea;
+  --text: #22182a;
+  --text-2: #6a5e73;
+  --text-3: #9c8fa7;
+  --main: #220925;
+  --main-hover: #3a1442;
+  --on-main: #ffffff;
+  --accent: #cfd11a;
+  --on-accent: #1b1420;
+  --ok: #2f9163;
+  --warn: #b4761a;
+  --crit: #b03a5b;
+  --brand-lift: #7c3a88;
+  --card-shadow: 0 1px 2px rgba(50, 15, 60, 0.05), 0 12px 34px rgba(60, 25, 80, 0.07);
+  --rail: 236px;
+  --d-fund: #22a06b;
+  --d-hire: #4c7ef3;
+  --d-team: #8e56d6;
+  --d-social: #e8833a;
+  --d-event: #de4c8a;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #121016;
+  --surface: #1c1826;
+  --surface-2: #242030;
+  --surface-3: #2e2740;
+  --border: #2d283b;
+  --border-strong: #3c3652;
+  --text: #eceaf2;
+  --text-2: #a49cb0;
+  --text-3: #736c80;
+  --main: #d7da3c;
+  --main-hover: #c7ca2e;
+  --on-main: #201a05;
+  --accent: #d7da3c;
+  --on-accent: #201a05;
+  --ok: #43c98c;
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 34px rgba(0, 0, 0, 0.25);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-fg: var(--text);
+  --color-fg-2: var(--text-2);
+  --color-fg-3: var(--text-3);
+  --color-main: var(--main);
+  --color-main-hover: var(--main-hover);
+  --color-on-main: var(--on-main);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-crit: var(--crit);
+  --color-lift: var(--brand-lift);
+  --color-d-fund: var(--d-fund);
+  --color-d-hire: var(--d-hire);
+  --color-d-team: var(--d-team);
+  --color-d-social: var(--d-social);
+  --color-d-event: var(--d-event);
+  --shadow-card: var(--card-shadow);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius-card: 14px;
+  --radius-btn: 10px;
+  --spacing-rail: var(--rail);
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--bg);
+    color: var(--text);
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .eyebrow {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--text-3);
+    font-weight: 600;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--card-shadow);
+  }
+  .brand-glyph {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--brand-lift), var(--accent));
+    flex: none;
+  }
+  .skeleton {
+    background: linear-gradient(90deg, var(--surface-2) 0%, var(--surface-3) 50%, var(--surface-2) 100%);
+    background-size: 200% 100%;
+    animation: wg-shimmer 1.4s ease-in-out infinite;
+    border-radius: 8px;
+  }
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+}
+
+@keyframes wg-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes wg-slide-in {
+  from { transform: translateX(16px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes wg-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Legal pages */
+.legal h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: var(--text); }
+.legal h2 { margin-top: 28px; font-size: 15px; font-weight: 650; color: var(--text); }
+.legal p, .legal ul { margin-top: 10px; }
+.legal ul { list-style: disc; padding-left: 20px; }
+.legal li { margin-top: 6px; }
+.legal b { color: var(--text); font-weight: 600; }
+.legal .meta { margin-top: 4px; font-size: 12.5px; color: var(--text-3); }

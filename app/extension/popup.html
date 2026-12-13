@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--bg:#F6F1FA;--surface:#fff;--border:#EBE3F3;--text:#22182A;--text-2:#6A5E73;--main:#220925;--accent:#CFD11A;--ok:#2F9163;--crit:#B03A5B}
+body{margin:0;width:300px;font:13px/1.5 Inter,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{padding:16px}.brand{display:flex;gap:8px;align-items:center;font-weight:750;font-size:15px;margin-bottom:12px}
+.glyph{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#7C3A88,var(--accent))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px;margin-bottom:10px}
+label{display:block;font-size:11px;color:var(--text-2);margin:6px 0 3px}input{width:100%;box-sizing:border-box;border:1px solid #DBD0EA;border-radius:8px;padding:7px 9px;font:inherit}
+button{margin-top:10px;width:100%;background:var(--main);color:#fff;border:0;border-radius:9px;padding:8px;font-weight:650;cursor:pointer}
+.row{display:flex;justify-content:space-between;padding:3px 0}.ok{color:var(--ok)}.bad{color:var(--crit)}.muted{color:var(--text-2);font-size:11.5px}
+</style></head><body><div class="wrap">
+<div class="brand"><div class="glyph"></div>Warmgraph</div>
+<div id="pairing" class="card">
+  <div class="muted">Pair this browser: in Warmgraph open Settings → Browser and copy the code.</div>
+  <label>Warmgraph address</label><input id="api" value="http://localhost:8000">
+  <label>Pairing code</label><input id="code" placeholder="e.g. 3F9A1C2B">
+  <button id="pair">Pair browser</button><div id="perr" class="bad"></div>
+</div>
+<div id="status" class="card" hidden>
+  <div class="row"><span>X</span><span id="x">…</span></div>
+  <div class="row"><span>LinkedIn</span><span id="li">…</span></div>
+  <div class="row"><span>Luma</span><span id="luma">…</span></div>
+  <div class="row"><span>Last check</span><span id="last">…</span></div>
+  <div class="row"><span>Searches waiting</span><span id="pending">…</span></div>
+  <button id="run">Check now</button>
+  <p class="muted">Read-only. Searches run in a background tab every 15 minutes while Chrome is open.</p>
+</div></div><script src="popup.js" type="module"></script></body></html>

@@ -1,0 +1,15 @@
+{
+  "panel_titles": {"now_and_dp": "How <product> solves these real-time use cases", "roadmap": "What <product> takes on next, as the roadmap ships"},
+  "rows_from": "usecase-map usecases.json (key, name, lane, budget_text, retention_text, job, includes, industries)",
+  "proof": {
+    "<usecase-key>": {
+      "writeup_title": "<plain title naming the product and the use case>",
+      "writeup_url": "<map url>#p.usecase-<slug>",
+      "code_url": "https://github.com/<org>/<repo>/tree/main/use-cases/<folder>",
+      "repo_folder": "<folder>"
+    }
+  },
+  "writeup_sections": ["The problem", "The budget", "Why the peak, not the average, decides", "The design with <product>", "Build it", "Test it", "Benchmark it against <incumbent>, tuned fairly", "Where it fits in your workloads", "Running it in production", "Frequently Asked Questions", "Try it"],
+  "repo_contents": ["docker-compose.yml (one command)", "simulator", "role scripts", "bridge from <incumbent>", "bench params", "compare script", "results.csv example", "graphs"],
+  "accounts_link": "See N target accounts ↓ (only lanes now and dp)"
+}

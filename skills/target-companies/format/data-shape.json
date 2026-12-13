@@ -1,0 +1,37 @@
+{
+ "_note": "Shape of one account row (placeholder values; fill from public sources only). Stored as an array in the map: [key, display name, country, industry, priority 1|2|3, stack evidence, leader, leader_conf V|P|U, workload + pitch, signals[[type, text, url, month]], tags]. Signal types: blog, talk, job, github, news, migration, <tech> (language affinity), <oss> (direct mention of the product or its OSS project). People, issues, connection counts and kit links join by account name from other files.",
+ "account": {
+  "name": "Acme Stream",
+  "country": "US",
+  "industry": "Commerce",
+  "priority": 1,
+  "stack": "<incumbent>: all order and inventory events flow through <incumbent> topics into the search index (engineering blog, Aug 2026). CDC from the main database through <incumbent> into the warehouse.",
+  "leader": "Jane Example, CTO (company site)",
+  "leader_conf": "P",
+  "workload_and_pitch": "Acme Stream streams per-store stock and price changes to keep search fresh, and tracks p50/p99 search latency. The product could carry a new per-store inventory/price fan-out next to <incumbent>.",
+  "signals": [
+   [
+    "blog",
+    "Engineering blog: order events flow through <incumbent> topics, p99 tracked.",
+    "https://example.com/blog/how-acme-stream-powers-search",
+    "2026-08"
+   ],
+   [
+    "<tech>",
+    "Acme Stream's GitHub org maintains forks of a <tech>-based proxy.",
+    "https://github.com/example-org",
+    "2026-03"
+   ]
+  ],
+  "usecase_keys": [
+   "inv",
+   "eng"
+  ]
+ },
+ "joined_per_account": {
+  "people": "[[login, name, role, kind (on-product | builder | voice | alumni), what they did, next step, link]]  (from active-people)",
+  "issues": "{issues, authors, by_problem: [[problem_id, n]], authors: [[login, company field, n, repo]], examples: [[title, url, month, repo]]}  (from developer-problems)",
+  "network": "{total, per_team_member_counts}  (from relationships; names never published from raw exports)",
+  "kit": "{lane line, slide url, kit url, repo folder url}  (from one-slide-pitch / trial-kit)"
+ }
+}
