@@ -14,35 +14,17 @@ Claude does the searching, drafting, publishing and reporting; a person approves
 
 <p align="center"><img src="docs/assets/loop.svg" alt="Warmgraph loop: 0 Map the market, 1 Listen, 2 Find, 3 Draft, 4 Approve (a person), 5 Publish, 6 Report, and engagement loops back to the tags" width="100%"></p>
 
-## Example: from thousands of repos to one honest blog
+## Example: live competitive benchmarking, then a blog worth reading
 
-<sub>A real run on public data, pulled from GitHub on 13 Dec 2026. Warmgraph is not affiliated with any project named here. The blog below is an outline only: no results until the benchmark is run.</sub>
+Give Warmgraph a product website and watch the run: problems users report on GitHub → adoption → every published
+benchmark and who ran it → the gap nobody measures → a blog draft on the Notion board.
 
-Give the app a product website: **qdrant.tech** (Qdrant, an open-source vector database written in Rust). It:
+<p align="center"><img src="docs/assets/live-run.svg" alt="Animated live run for qdrant.tech: GitHub issue counts, competitor stars, published benchmarks, the gap, and the blog draft appear step by step" width="100%"></p>
 
-1. **Searches issues on GitHub** for the problems users describe. 33,116 issues anywhere on GitHub mention
-   *"vector database"*. Across the five main open-source vector databases (Qdrant, Milvus, Weaviate, Chroma,
-   pgvector): *"memory"* 11,657 issues, *"index build"* 2,180, *"recall"* 707, *"OOM"* 563, and *"filter" + "slow"*
-   315, which is **the fastest-growing: 102 in the last 12 months vs 44 the year before (▲ 2.3×)**.
-2. **Tracks adoption** of each competitor's main repo (GitHub stars today): Milvus 46,860 · Chroma 29,872 ·
-   pgvector 24,016 · Weaviate 16,993 (Qdrant itself: 36,016).
-3. **Collects the published benchmarks**, with who ran them and how:
-
-   | Project | Publishes a performance benchmark? | Where | Who runs it |
-   |---|---|---|---|
-   | Qdrant | Yes | [qdrant/vector-db-benchmark](https://github.com/qdrant/vector-db-benchmark) | the vendor, on its chosen setup |
-   | Milvus | Yes | [zilliztech/VectorDBBench](https://github.com/zilliztech/VectorDBBench) | Zilliz (the company behind Milvus) |
-   | Weaviate | Yes | [weaviate/weaviate-benchmarking](https://github.com/weaviate/weaviate-benchmarking) | the vendor |
-   | Chroma | No performance benchmark repo found | – | – |
-   | pgvector | No benchmark repo found | – | – |
-
-4. **Finds the gap:** the fastest-growing complaint is slow filtered search, and every published benchmark is run
-   by a vendor on its own setup. Suggested benchmark: filtered search on all five, one machine, one public dataset,
-   a public repo anyone can rerun.
-5. **Drafts the blog** on the Notion board: *"Filtered vector search gets slow: we ran five databases on the same
-   machine."* Outline: the problem in users' words, with linked GitHub issues; the setup; results, **including every
-   case where Qdrant is slower**; how to choose. It stays **Draft**, and its Go-live gate shows ⛔ until the
-   benchmark repo is public.
+<sub>Real public data from GitHub, 13 Dec 2026: issue counts from GitHub search across Qdrant, Milvus, Weaviate, Chroma and
+pgvector; stars from each repo; benchmarks from [qdrant/vector-db-benchmark](https://github.com/qdrant/vector-db-benchmark),
+[zilliztech/VectorDBBench](https://github.com/zilliztech/VectorDBBench) and [weaviate/weaviate-benchmarking](https://github.com/weaviate/weaviate-benchmarking).
+Warmgraph is not affiliated with any project named here. The blog is an outline only: no results until the benchmark is run.</sub>
 
 ---
 

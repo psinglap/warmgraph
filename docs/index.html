@@ -186,7 +186,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* research run */
 .rr{display:grid;grid-template-columns:1fr 1.15fr;gap:16px;margin-top:28px}
 @media(max-width:960px){.rr{grid-template-columns:1fr}}
-.feed{padding:20px;background:#17121c;color:#e9e3ef;border-radius:14px;font:12.5px/1.75 ui-monospace,Menlo,monospace;min-height:420px}
+.feed{position:sticky;top:76px;align-self:start;padding:20px;background:#17121c;color:#e9e3ef;border-radius:14px;font:12.5px/1.75 ui-monospace,Menlo,monospace;min-height:420px}
 .feed .l{opacity:0;transform:translateY(4px);transition:opacity .35s,transform .35s}
 .feed .l.on{opacity:1;transform:none}
 .feed .g{color:#cfd11a}.feed .m{color:#9c8fa7}.feed .ok{color:#43c98c}
@@ -201,8 +201,28 @@ table.bt td{padding:9px 6px;border-bottom:1px solid var(--border);color:var(--te
 table.bt td:first-child{color:var(--text);font-weight:600}
 table.bt small{display:block;color:var(--text-3);font-size:11px}
 .np{color:var(--crit);font-weight:600}
-.gap{margin-top:14px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 18%,transparent);font-size:13px}
-.blog{margin-top:14px;padding:16px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface-2)}
+.gap{margin-top:0;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 18%,transparent);font-size:13px}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.steps span{font-size:11px;padding:4px 9px;border-radius:999px;border:1px solid var(--border);color:var(--text-3);transition:all .3s}
+.steps span.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.steps span.cur{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 45%,transparent)}
+.stg{opacity:.16;filter:grayscale(1);transition:opacity .5s,filter .5s;margin-top:12px}
+.stg.on{opacity:1;filter:none}
+.stg .eyebrow{margin-bottom:6px}
+.bars{display:grid;gap:5px}
+.br{display:grid;grid-template-columns:118px 1fr auto;align-items:center;gap:8px;font-size:12px;color:var(--text-2)}
+.br i{height:9px;border-radius:5px;background:color-mix(in srgb,var(--text) 22%,transparent);width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.stg.on .br i{width:max(var(--w),4px)}
+.br b{font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;white-space:nowrap}
+.br em{font-style:normal;color:var(--crit);font-weight:700;margin-left:4px}
+.br.hot span,.br.you span{color:var(--text);font-weight:700}
+.br.hot i{background:var(--crit)}.br.you i{background:var(--accent)}
+.stg table.bt tr{opacity:0;transition:opacity .3s}
+.stg.on table.bt tr{opacity:1}
+.feed .cursor{display:inline-block;width:7px;height:14px;background:#cfd11a;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.replay{margin-top:12px;font:600 12px Inter,sans-serif;padding:6px 12px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text-2);cursor:pointer}
+.blog{margin-top:0;padding:16px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface-2)}
 .blog .ttl{font-weight:700;font-size:15.5px;line-height:1.35;margin-top:4px}
 .blog ol{margin:8px 0 0 18px;font-size:12.5px;color:var(--text-2)}
 .blog ol li{margin:3px 0}
@@ -286,23 +306,50 @@ table.bt small{display:block;color:var(--text-3);font-size:11px}
       <div class="l"><span class="ok">✓</span> Problem page created · benchmark suggested · blog drafted</div>
       <div class="l"><span class="m">→ Notion: Channel Posts · Draft · gate ⛔ until the benchmark repo is public</span></div>
     </div>
-    <div class="card bench">
-      <div class="eyebrow">Published benchmarks · who runs them</div>
-      <table class="bt">
-        <tr><th>Project</th><th>Benchmark</th><th>Run by</th></tr>
-        <tr><td>Qdrant</td><td><a href="https://github.com/qdrant/vector-db-benchmark">vector-db-benchmark</a></td><td>the vendor</td></tr>
-        <tr><td>Milvus</td><td><a href="https://github.com/zilliztech/VectorDBBench">VectorDBBench</a></td><td>Zilliz</td></tr>
-        <tr><td>Weaviate</td><td><a href="https://github.com/weaviate/weaviate-benchmarking">weaviate-benchmarking</a></td><td>the vendor</td></tr>
-        <tr><td>Chroma</td><td class="np">no performance benchmark repo</td><td class="np">–</td></tr>
-        <tr><td>pgvector</td><td class="np">no benchmark repo</td><td class="np">–</td></tr>
-      </table>
-      <div class="gap"><b>The gap:</b> slow filtered search is the fastest-growing complaint (▲ 2.3× in a year), and every published benchmark is run by a vendor on its own setup. Suggested benchmark: filtered search on all five, one machine, one public dataset, a repo anyone can rerun.</div>
-      <div class="blog">
-        <div class="eyebrow">Blog draft · Problems &amp; use cases → Channel Posts</div>
-        <div class="ttl">Filtered vector search gets slow: we ran five databases on the same machine.</div>
-        <ol><li>The problem in users' own words, with linked GitHub issues</li><li>The setup: one machine, one dataset, a repo to rerun it</li><li>Results, including every case where Qdrant is slower</li><li>How to choose for your workload</li></ol>
-        <div class="row"><span class="chip">Draft</span><span class="chip">Links to: Code</span><span class="chip" style="color:var(--crit)">⛔ Code is not live yet</span></div>
+    <div class="card bench" id="flow">
+      <div class="steps"><span data-s="4">1 · Problems</span><span data-s="6">2 · Adoption</span><span data-s="8">3 · Benchmarks</span><span data-s="9">4 · Gap</span><span data-s="10">5 · Blog draft</span></div>
+      <div class="stg" data-at="4">
+        <div class="eyebrow">What users complain about · GitHub issues in the 5 repos</div>
+        <div class="bars">
+          <div class="br"><span>"memory"</span><i style="--w:100%"></i><b>11,657</b></div>
+          <div class="br"><span>"index build"</span><i style="--w:19%"></i><b>2,180</b></div>
+          <div class="br"><span>"recall"</span><i style="--w:6%"></i><b>707</b></div>
+          <div class="br hot"><span>"filter" + "slow"</span><i style="--w:3%"></i><b>315 <em>▲ 2.3× in a year</em></b></div>
+        </div>
       </div>
+      <div class="stg" data-at="6">
+        <div class="eyebrow">Adoption · GitHub stars today</div>
+        <div class="bars">
+          <div class="br"><span>Milvus</span><i style="--w:100%"></i><b>46,860</b></div>
+          <div class="br you"><span>Qdrant (you)</span><i style="--w:77%"></i><b>36,016</b></div>
+          <div class="br"><span>Chroma</span><i style="--w:64%"></i><b>29,872</b></div>
+          <div class="br"><span>pgvector</span><i style="--w:51%"></i><b>24,016</b></div>
+          <div class="br"><span>Weaviate</span><i style="--w:36%"></i><b>16,993</b></div>
+        </div>
+      </div>
+      <div class="stg" data-at="8">
+        <div class="eyebrow">Published benchmarks · who runs them</div>
+        <table class="bt">
+          <tr><th>Project</th><th>Benchmark</th><th>Run by</th></tr>
+          <tr><td>Qdrant</td><td><a href="https://github.com/qdrant/vector-db-benchmark">vector-db-benchmark</a></td><td>the vendor</td></tr>
+          <tr><td>Milvus</td><td><a href="https://github.com/zilliztech/VectorDBBench">VectorDBBench</a></td><td>Zilliz</td></tr>
+          <tr><td>Weaviate</td><td><a href="https://github.com/weaviate/weaviate-benchmarking">weaviate-benchmarking</a></td><td>the vendor</td></tr>
+          <tr><td>Chroma</td><td class="np">none found</td><td class="np">–</td></tr>
+          <tr><td>pgvector</td><td class="np">none found</td><td class="np">–</td></tr>
+        </table>
+      </div>
+      <div class="stg" data-at="9">
+        <div class="gap"><b>The gap:</b> slow filtered search is the fastest-growing complaint, and every published benchmark is run by a vendor on its own setup. <b>Suggested benchmark:</b> filtered search on all five, one machine, one public dataset, a repo anyone can rerun.</div>
+      </div>
+      <div class="stg" data-at="10">
+        <div class="blog">
+          <div class="eyebrow">Blog draft · on the Notion board</div>
+          <div class="ttl">Filtered vector search gets slow: we ran five databases on the same machine.</div>
+          <ol><li>The problem in users' own words, with linked GitHub issues</li><li>The setup: one machine, one dataset, a repo to rerun it</li><li>Results, including every case where Qdrant is slower</li><li>How to choose for your workload</li></ol>
+          <div class="row"><span class="chip">Draft</span><span class="chip">Links to: Code</span><span class="chip" style="color:var(--crit)">⛔ waits until the benchmark repo is public</span></div>
+        </div>
+      </div>
+      <button class="replay" id="replay" type="button">↻ Replay</button>
     </div>
   </div>
   <p class="note">Real public data from GitHub, 13 Dec 2026 (issue counts from GitHub search; stars from each repo). Warmgraph is not affiliated with any project named here. The blog is an outline only: no results until the benchmark is run.</p>
@@ -495,13 +542,19 @@ RESULT: DONE
 })();
 
 (function(){
-  var feed=document.getElementById('feed'); if(!feed) return; var done=false;
-  function run(){ if(done) return; done=true;
-    var lines=feed.querySelectorAll('.l'); lines.forEach(function(l,i){ setTimeout(function(){l.classList.add('on')}, 250+i*380); });
-    feed.querySelectorAll('[data-to]').forEach(function(el){ var to=+el.dataset.to, t0=performance.now(), d=3600;
-      (function tick(t){ var k=Math.min(1,(t-t0)/d); el.textContent=Math.round(to*(1-Math.pow(1-k,3))).toLocaleString(); if(k<1) requestAnimationFrame(tick); })(t0); });
-  }
-  if('IntersectionObserver' in window){ new IntersectionObserver(function(e,o){ if(e[0].isIntersecting){run();o.disconnect();} },{threshold:.3}).observe(feed); } else run();
+  var feed=document.getElementById('feed'), flow=document.getElementById('flow'); if(!feed||!flow) return;
+  var lines=[].slice.call(feed.querySelectorAll('.l')), stg=[].slice.call(flow.querySelectorAll('.stg')), steps=[].slice.call(flow.querySelectorAll('.steps span')), timers=[], started=false, STEP=700;
+  var cur=document.createElement('span'); cur.className='cursor';
+  function reset(){ timers.forEach(clearTimeout); timers=[]; lines.forEach(function(l){l.classList.remove('on')}); stg.forEach(function(x){x.classList.remove('on')}); steps.forEach(function(x){x.classList.remove('on','cur')}); flow.querySelectorAll('table.bt tr').forEach(function(r){r.style.transitionDelay=''}); }
+  function show(i){ var l=lines[i]; l.classList.add('on'); l.appendChild(cur);
+    stg.forEach(function(x){ if(+x.dataset.at===i){ x.classList.add('on'); x.querySelectorAll('table.bt tr').forEach(function(r,k){r.style.transitionDelay=(k*.22)+'s'}); } });
+    steps.forEach(function(x){ x.classList.remove('cur'); if(+x.dataset.s<=i){ x.classList.add('on'); } });
+    var last=steps.filter(function(x){return +x.dataset.s<=i}).pop(); if(last) last.classList.add('cur'); }
+  function count(){ feed.querySelectorAll('[data-to]').forEach(function(el){ var to=+el.dataset.to, t0=performance.now(), d=lines.length*STEP;
+    (function tick(t){ var k=Math.min(1,(t-t0)/d); el.textContent=Math.round(to*(1-Math.pow(1-k,3))).toLocaleString(); if(k<1) requestAnimationFrame(tick); })(t0); }); }
+  function run(){ reset(); count(); lines.forEach(function(l,i){ timers.push(setTimeout(function(){show(i)}, 300+i*STEP)); }); }
+  document.getElementById('replay').addEventListener('click', run);
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(e,o){ if(e[0].isIntersecting&&!started){started=true;run();o.disconnect();} },{threshold:.25}).observe(feed); } else run();
 })();
 </script>
 </body>
