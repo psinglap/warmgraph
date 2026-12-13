@@ -1,16 +1,16 @@
 # Warmgraph
 
-**Pre-sales customer engagement from live signals.**
+**Build trust with your customers by understanding their problem.** Pre-sales customer engagement from live signals.
 
 Warmgraph finds the people already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
-dev.to, YouTube, X and LinkedIn, and helps you show up with an honest, useful answer before they ever talk to sales.
+dev.to, YouTube, X and LinkedIn, and helps you answer with something honest and genuinely useful.
 Claude does the searching, drafting, publishing and reporting; a person approves every word. Free and open source.
 
 🌐 **Website:** https://psinglap.github.io/warmgraph/ · 📋 **Notion template:** [duplicate it](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242) ·
 💬 **Slack digest:** [slack-digest/](slack-digest/) · 🤖 **Routines:** [claude-routines/](claude-routines/) ·
 💻 **Laptop job:** [laptop-job/](laptop-job/)
 
-> **No pitch. Just help, told honestly.** Positioning, told straight · trust before pipeline · their need, not your pitch.
+> **No sales skill involved.** Tell your positioning honestly · credibility over selling · see it from their side.
 
 <p align="center"><img src="docs/assets/loop.svg" alt="Warmgraph loop: 0 Map the market, 1 Listen, 2 Find, 3 Draft, 4 Approve (a person), 5 Publish, 6 Report, and engagement loops back to the tags" width="100%"></p>
 
