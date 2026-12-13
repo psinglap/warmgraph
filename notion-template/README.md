@@ -18,7 +18,7 @@ Or build it yourself from the schema below.
 
 ```
 🛰️ Content Hub
-├── Signal tags              what to listen for            ← you fill this in
+├── Signal tags              what to listen for            ← found live from your URL + persona; people add more
 ├── Live signals             conversations + draft replies ← routine 02 + laptop job write, people engage
 ├── 🧩 Problems & use cases  recurring problems            ← routine 03 writes, people move the Stage
 ├── Channel Posts            every post, every platform    ← Claude drafts, people approve, routine 04 publishes
@@ -131,6 +131,6 @@ Slack text · Would post to · Status (Preview only · Sent to Slack)
 1. Share the page with your Notion integration (Composio or the Notion connector Claude uses).
 2. Copy each database's id (open it as a full page; the 32-character id is in the URL) into the placeholders
    listed in [claude-routines/README.md](../claude-routines/README.md).
-3. Add 10–20 rows to **Signal tags**. The [problem-signals skill](../skills/problem-signals/SKILL.md) shows how to
-   find the phrases from real issue titles and questions.
+3. Fill **Signal tags**: the [problem-signals skill](../skills/problem-signals/SKILL.md) generates them live from your
+   website URL and persona (phrases taken from real issue titles and questions). Anyone can add or edit a tag by hand.
 4. Edit the **Playbook** page: your names, voice, words to avoid.

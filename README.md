@@ -21,27 +21,33 @@ reporting; a person decides what gets said.
 
 ## Example: from thousands of repos to one honest blog
 
-<sub>Illustrative: Mozie is the example product; Competitors A–C and all the numbers are made up. In a real run every number links to its source.</sub>
+<sub>A real run on public data, pulled from GitHub on 13 Dec 2026. Warmgraph is not affiliated with any project named here. The blog below is an outline only: no results until the benchmark is run.</sub>
 
-Give the app a product website (`mozie.app`; for this example, picture it as an open-source vector database). It:
+Give the app a product website: **qdrant.tech** (Qdrant, an open-source vector database written in Rust). It:
 
-1. **Searches issues across all public GitHub repos** for the problems users describe: *"slow index rebuild"*
-   2,410 issues (▲ 2.4× since 2024), *"recall drops at scale"* 1,876, *"memory on small boxes"* 1,302.
-2. **Tracks adoption** for 11 competitor repos: stars, 12-month growth, PyPI and npm downloads.
-3. **Collects 23 published benchmarks**, each with the hardware, dataset and settings it was run with:
+1. **Searches issues on GitHub** for the problems users describe. 33,116 issues anywhere on GitHub mention
+   *"vector database"*. Across the five main open-source vector databases (Qdrant, Milvus, Weaviate, Chroma,
+   pgvector): *"memory"* 11,657 issues, *"index build"* 2,180, *"recall"* 707, *"OOM"* 563, and *"filter" + "slow"*
+   315, which is **the fastest-growing: 102 in the last 12 months vs 44 the year before (▲ 2.3×)**.
+2. **Tracks adoption** of each competitor's main repo (GitHub stars today): Milvus 46,860 · Chroma 29,872 ·
+   pgvector 24,016 · Weaviate 16,993 (Qdrant itself: 36,016).
+3. **Collects the published benchmarks**, with who ran them and how:
 
-   | Metric | Competitor A | Competitor B | Competitor C |
+   | Project | Publishes a performance benchmark? | Where | Who runs it |
    |---|---|---|---|
-   | p95 query latency, 1M vectors | 4 ms (32 vCPU, in memory) | 9 ms (8 vCPU, disk) | not published |
-   | Recall@10, 10M vectors | 0.95 (HNSW, m=32) | not published | 0.91 (IVF, 4096 lists) |
-   | Rebuild after 1M updates | **not published** | **not published** | **not published** |
+   | Qdrant | Yes | [qdrant/vector-db-benchmark](https://github.com/qdrant/vector-db-benchmark) | the vendor, on its chosen setup |
+   | Milvus | Yes | [zilliztech/VectorDBBench](https://github.com/zilliztech/VectorDBBench) | Zilliz (the company behind Milvus) |
+   | Weaviate | Yes | [weaviate/weaviate-benchmarking](https://github.com/weaviate/weaviate-benchmarking) | the vendor |
+   | Chroma | No performance benchmark repo found | – | – |
+   | pgvector | No benchmark repo found | – | – |
 
-4. **Finds the gap:** the fastest-growing complaint is one no vendor measures. Suggested benchmark: rebuild time
-   after 1M updates, all four databases, one 8 vCPU machine, a public repo anyone can rerun.
-5. **Drafts the blog** on the Notion board: *"How long does a vector index take to rebuild after a million updates?
-   We measured four databases on the same machine."* Outline: the problem in users' words with linked issues; the
-   setup; results, **including the two cases where Mozie is slower**; how to choose. It stays **Draft**, and its
-   Go-live gate shows ⛔ until the benchmark repo is public.
+4. **Finds the gap:** the fastest-growing complaint is slow filtered search, and every published benchmark is run
+   by a vendor on its own setup. Suggested benchmark: filtered search on all five, one machine, one public dataset,
+   a public repo anyone can rerun.
+5. **Drafts the blog** on the Notion board: *"Filtered vector search gets slow: we ran five databases on the same
+   machine."* Outline: the problem in users' words, with linked GitHub issues; the setup; results, **including every
+   case where Qdrant is slower**; how to choose. It stays **Draft**, and its Go-live gate shows ⛔ until the
+   benchmark repo is public.
 
 ---
 
@@ -51,7 +57,7 @@ Give the app a product website (`mozie.app`; for this example, picture it as an 
 
 | Board | What's on it | Who writes |
 |---|---|---|
-| **Signal tags** | What to listen for: pain, switching, use cases, tech, moments, mentions of you | You |
+| **Signal tags** | What to listen for: pain, switching, use cases, tech, moments, mentions of you. Found live from your website URL and your persona; anyone can add more | Auto (from your URL + persona) and people |
 | **Live signals** | Conversations found each morning, each with a draft reply. New → Drafted → Engaged / Skipped | Routine 02, laptop job; people engage |
 | **🧩 Problems & use cases** | Recurring problems found across signals; Blog / Doc / Code URL are the single source of truth for links | Routine 03; people move the Stage |
 | **Channel Posts** | One card per platform version of a post. Draft → In review → Ready to go live → Published | Claude drafts, people approve, routine 04 publishes |
@@ -65,19 +71,15 @@ Give the app a product website (`mozie.app`; for this example, picture it as an 
 Two messages a day. Later runs **edit the same message** instead of posting new ones. Full format and examples:
 [slack-digest/](slack-digest/README.md).
 
-```text
-📊 Mozie daily digest · Tue 8 Dec                         📡 Mozie live signals · Tue 8 Dec
-12,480 social impressions (▲ +1,236) · 41 live posts      🆕 New today: 5 conversations. Each has a draft reply
-🆕 Posted in the last 24 h: 3 posts · X · LinkedIn          in Notion: edit it, post it yourself, move it to Engaged.
-📅 Today's posts                                          🔴 High
-  • 9:00 am · LinkedIn · Footprint benchmark · ✅ posted     • Reddit · "Anyone tried Mozie for…" · Reply · draft
-  • 10:00 am · Hacker News · Ask HN · ⏳ by hand · Post now 🟡 Medium
-⏳ Up next: 4 scheduled · 3 ready · 5 in review             • Stack Overflow · Consumer lag spikes · Answer · draft
-📈 Top movers: X · Replay demo +540                       💬 Replies on our posts: 1 unanswered
-👉 Content Hub in Notion                                   👀 Competitor watch · So what for us: …
-                                                          Updated 7:14 am: X, LinkedIn, YouTube checked from the laptop.
-```
-<sub>Mozie as the example company, with made-up numbers, to show the format.</sub>
+**Message 1 · 📊 Daily digest**, posted at 6:00 and edited at 13:00 and 18:00 as posts go live:
+
+<p align="center"><img src="docs/assets/slack-daily.svg" alt="Slack message from Content Hub: daily digest with impressions, today's posts, up next, top movers" width="100%"></p>
+
+**Message 2 · 📡 Live signals**, posted at 6:30 and edited at 7:10 when the laptop job adds X, LinkedIn and YouTube:
+
+<p align="center"><img src="docs/assets/slack-signals.svg" alt="Slack message from Content Hub: live signals with conversations by priority, each with a draft reply" width="100%"></p>
+
+<sub>Format only: a vector-database team as the example, with made-up numbers and no real company.</sub>
 
 ## 🤖 The Claude routines
 
@@ -148,7 +150,7 @@ install steps: [laptop-job/](laptop-job/README.md). What it does, in order:
 
 1. **[Duplicate the Notion board](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242)** (setup notes in [notion-template/](notion-template/)), share it with your Notion connection,
    copy the database ids.
-2. **Add 10–20 Signal tags** and edit the **Playbook** with your names and voice.
+2. **Generate your Signal tags** from your website URL and persona (the [problem-signals skill](skills/problem-signals/SKILL.md) finds them live), add any of your own, and edit the **Playbook** with your names and voice.
 3. **Connect your accounts in Composio**: Notion, Slack, Reddit, dev.to, GitHub, Google Analytics, YouTube.
 4. **Create the routines** from [claude-routines/](claude-routines/), run each with `DRY_RUN`, then turn it on.
 5. Optional: install the [laptop job](laptop-job/) for X and LinkedIn, and run the [app](app/) for the market map.

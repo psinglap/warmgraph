@@ -94,6 +94,7 @@ h3{font-size:16px;font-weight:650;letter-spacing:-.01em}
 /* slack */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
 @media(max-width:900px){.two{grid-template-columns:1fr}}
+.stack{display:grid;gap:12px;max-width:820px;margin:28px auto 0}.stack .cap{margin-top:14px;font-size:14px;color:var(--text-2)}.stack .cap:first-child{margin-top:0}
 .slack{padding:18px 20px;font-size:13.5px}
 .slack .hdr{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .slack .av{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--lift),var(--accent))}
@@ -268,42 +269,43 @@ table.bt small{display:block;color:var(--text-3);font-size:11px}
 <section id="research"><div class="wrap">
   <div class="eyebrow">Example run · from thousands of repos to one honest blog</div>
   <h2>Live competitive benchmarking, then a blog worth reading</h2>
-  <p class="sub">Give the app a product website. It searches issues across every public GitHub repository for the problems your users describe, pulls adoption for each competitor's repos, collects every benchmark they've published with its test conditions, and finds what nobody has measured. That gap becomes a benchmark to run and a blog to write.</p>
+  <p class="sub">Give the app a product website. It searches GitHub issues for the problems your users describe, pulls adoption for each competitor's repo, collects every benchmark they've published and who ran it, and finds what nobody has measured neutrally. That gap becomes a benchmark to run and a blog to write. Below is a real run on public data.</p>
   <div class="rr">
     <div class="feed" id="feed">
-      <div class="counters"><div class="ctr"><b data-to="6940">0</b><span>matching GitHub issues</span></div><div class="ctr"><b data-to="11">0</b><span>competitor repos tracked</span></div><div class="ctr"><b data-to="23">0</b><span>published benchmarks</span></div></div>
-      <div class="l"><span class="m">live run · mozie.app</span></div>
-      <div class="l"><span class="ok">✓</span> Profile: open-source vector database · 14 pain phrases</div>
-      <div class="l"><span class="ok">✓</span> Competitors: A, B, C · 11 public repos</div>
-      <div class="l"><span class="g">→</span> Searching issues on all public GitHub, 2023–2026…</div>
-      <div class="l">&nbsp;&nbsp;"slow index rebuild"&nbsp;&nbsp;&nbsp;2,410 issues <span class="g">▲ 2.4× since 2024</span></div>
-      <div class="l">&nbsp;&nbsp;"recall drops at scale" 1,876 issues</div>
-      <div class="l">&nbsp;&nbsp;"memory on small boxes" 1,302 issues</div>
-      <div class="l"><span class="ok">✓</span> Adoption: stars, 12-month growth, PyPI + npm downloads</div>
-      <div class="l"><span class="g">→</span> Collecting published benchmarks + conditions…</div>
-      <div class="l"><span class="ok">✓</span> 23 numbers from 3 vendors · hardware, dataset, settings kept</div>
-      <div class="l"><span class="g">!</span> Gap: nobody publishes rebuild time after heavy updates</div>
+      <div class="counters"><div class="ctr"><b data-to="33116">0</b><span>GitHub issues mention "vector database"</span></div><div class="ctr"><b data-to="5">0</b><span>open-source databases compared</span></div><div class="ctr"><b data-to="3">0</b><span>vendor benchmark repos</span></div></div>
+      <div class="l"><span class="m">live run · qdrant.tech · 13 Dec 2026</span></div>
+      <div class="l"><span class="ok">✓</span> Profile: Qdrant, open-source vector database (Rust)</div>
+      <div class="l"><span class="ok">✓</span> Competitors: Milvus, Weaviate, Chroma, pgvector</div>
+      <div class="l"><span class="g">→</span> Searching issues in the 5 repos…</div>
+      <div class="l">&nbsp;&nbsp;"memory"&nbsp;&nbsp;11,657 · "index build" 2,180 · "recall" 707</div>
+      <div class="l">&nbsp;&nbsp;"filter" + "slow" 315 <span class="g">▲ 2.3× in a year (44 → 102)</span></div>
+      <div class="l"><span class="ok">✓</span> Adoption: Milvus 46,860★ · Chroma 29,872★ · pgvector 24,016★ · Weaviate 16,993★</div>
+      <div class="l"><span class="g">→</span> Collecting published benchmarks + who ran them…</div>
+      <div class="l"><span class="ok">✓</span> 3 vendor benchmark repos · none for Chroma or pgvector</div>
+      <div class="l"><span class="g">!</span> Gap: no neutral, same-machine filtered-search run across all five</div>
       <div class="l"><span class="ok">✓</span> Problem page created · benchmark suggested · blog drafted</div>
       <div class="l"><span class="m">→ Notion: Channel Posts · Draft · gate ⛔ until the benchmark repo is public</span></div>
     </div>
     <div class="card bench">
-      <div class="eyebrow">Benchmarks found · each with its conditions</div>
+      <div class="eyebrow">Published benchmarks · who runs them</div>
       <table class="bt">
-        <tr><th>Metric</th><th>Competitor A</th><th>Competitor B</th><th>Competitor C</th></tr>
-        <tr><td>p95 query latency, 1M vectors</td><td>4 ms<small>32 vCPU, in memory</small></td><td>9 ms<small>8 vCPU, disk</small></td><td class="np">not published</td></tr>
-        <tr><td>Recall@10, 10M vectors</td><td>0.95<small>HNSW, m=32</small></td><td class="np">not published</td><td>0.91<small>IVF, 4096 lists</small></td></tr>
-        <tr><td>Rebuild after 1M updates</td><td class="np">not published</td><td class="np">not published</td><td class="np">not published</td></tr>
+        <tr><th>Project</th><th>Benchmark</th><th>Run by</th></tr>
+        <tr><td>Qdrant</td><td><a href="https://github.com/qdrant/vector-db-benchmark">vector-db-benchmark</a></td><td>the vendor</td></tr>
+        <tr><td>Milvus</td><td><a href="https://github.com/zilliztech/VectorDBBench">VectorDBBench</a></td><td>Zilliz</td></tr>
+        <tr><td>Weaviate</td><td><a href="https://github.com/weaviate/weaviate-benchmarking">weaviate-benchmarking</a></td><td>the vendor</td></tr>
+        <tr><td>Chroma</td><td class="np">no performance benchmark repo</td><td class="np">–</td></tr>
+        <tr><td>pgvector</td><td class="np">no benchmark repo</td><td class="np">–</td></tr>
       </table>
-      <div class="gap"><b>The gap:</b> "slow index rebuild" is the fastest-growing complaint on GitHub, and no vendor publishes it. Suggested benchmark: rebuild time after 1M updates, all four databases, the same 8 vCPU machine, a public repo anyone can rerun.</div>
+      <div class="gap"><b>The gap:</b> slow filtered search is the fastest-growing complaint (▲ 2.3× in a year), and every published benchmark is run by a vendor on its own setup. Suggested benchmark: filtered search on all five, one machine, one public dataset, a repo anyone can rerun.</div>
       <div class="blog">
         <div class="eyebrow">Blog draft · Problems &amp; use cases → Channel Posts</div>
-        <div class="ttl">How long does a vector index take to rebuild after a million updates? We measured four databases on the same machine.</div>
-        <ol><li>The problem in users' own words, with three linked GitHub issues</li><li>The setup: one machine, one dataset, a repo to rerun it</li><li>Results, including the two cases where Mozie is slower</li><li>How to choose for your workload</li></ol>
+        <div class="ttl">Filtered vector search gets slow: we ran five databases on the same machine.</div>
+        <ol><li>The problem in users' own words, with linked GitHub issues</li><li>The setup: one machine, one dataset, a repo to rerun it</li><li>Results, including every case where Qdrant is slower</li><li>How to choose for your workload</li></ol>
         <div class="row"><span class="chip">Draft</span><span class="chip">Links to: Code</span><span class="chip" style="color:var(--crit)">⛔ Code is not live yet</span></div>
       </div>
     </div>
   </div>
-  <p class="note">Illustrative example: Mozie is the example product; Competitors A–C and all the numbers are made up. In a real run every number links to its source.</p>
+  <p class="note">Real public data from GitHub, 13 Dec 2026 (issue counts from GitHub search; stars from each repo). Warmgraph is not affiliated with any project named here. The blog is an outline only: no results until the benchmark is run.</p>
 </div></section>
 
 <section id="day"><div class="wrap">
@@ -326,63 +328,65 @@ table.bt small{display:block;color:var(--text-3);font-size:11px}
 <section id="notion"><div class="wrap">
   <div class="eyebrow">Where the team works</div>
   <h2>The Notion board you can copy</h2>
-  <p class="sub">Seven connected databases and a Playbook page. One card per platform version of a post; the card body is exactly what gets published. Duplicate it, add your signal tags, and point the routines at it.</p>
+  <p class="sub">Seven connected databases and a Playbook page. One card per platform version of a post; the card body is exactly what gets published. Duplicate it, generate your signal tags from your website URL and persona (add your own any time), and point the routines at it.</p>
   <div class="tabs"><span class="tab on">Channel Posts · Pipeline</span><span class="tab">By platform</span><span class="tab">Live signals · Inbox</span><span class="tab">Problems · Stage</span><span class="tab">Problem threads</span><span class="tab">Engagement Log</span><span class="tab">Slack digest preview</span><span class="tab">📌 Playbook</span></div>
   <div class="card board">
     <div class="col"><h4><span class="dot" style="background:var(--text-3)"></span>Draft<span class="c">4</span></h4>
-      <div class="pc"><div class="ttl">Per-record ordering without a global lock</div><div class="row"><span class="dot" style="background:#4c7ef3"></span>LinkedIn · <span class="gate-ok">✅ Blog is live</span></div></div>
-      <div class="pc"><div class="ttl">How do you test consumer rebalancing?</div><div class="row"><span class="dot" style="background:#b4761a"></span>Hacker News · Ask HN</div></div>
+      <div class="pc"><div class="ttl">Filtered search on five vector DBs, one machine</div><div class="row"><span class="dot" style="background:#4c7ef3"></span>LinkedIn · <span class="gate-ok">✅ Blog is live</span></div></div>
+      <div class="pc"><div class="ttl">How do you benchmark filtered vector search?</div><div class="row"><span class="dot" style="background:#b4761a"></span>Hacker News · Ask HN</div></div>
     </div>
     <div class="col"><h4><span class="dot" style="background:var(--warn)"></span>In review<span class="c">3</span></h4>
-      <div class="pc"><div class="ttl">Replaying a day of events in 30 seconds</div><div class="row"><span class="dot" style="background:#22182a"></span>X · thread · <span class="gate-no">⛔ Code is not live yet</span></div></div>
-      <div class="pc"><div class="ttl">Sizing partitions for bursty traffic?</div><div class="row"><span class="dot" style="background:#e8833a"></span>Reddit · question</div></div>
+      <div class="pc"><div class="ttl">Rebuilding an HNSW index after 1M deletes</div><div class="row"><span class="dot" style="background:#22182a"></span>X · thread · <span class="gate-no">⛔ Code is not live yet</span></div></div>
+      <div class="pc"><div class="ttl">Sizing HNSW for 10M vectors on one box?</div><div class="row"><span class="dot" style="background:#e8833a"></span>Reddit · question</div></div>
     </div>
     <div class="col"><h4><span class="dot" style="background:#4c7ef3"></span>Ready to go live<span class="c">2</span></h4>
-      <div class="pc"><div class="ttl">Why per-record ordering is enough</div><div class="row"><span class="dot" style="background:#8e56d6"></span>dev.to · 9:12 am · <span class="gate-ok">✅</span></div></div>
-      <div class="pc"><div class="ttl">Footprint benchmark on a laptop</div><div class="row"><span class="dot" style="background:#4c7ef3"></span>LinkedIn · 9:00 am · <span class="gate-ok">✅</span></div></div>
+      <div class="pc"><div class="ttl">Pre- vs post-filtering, explained</div><div class="row"><span class="dot" style="background:#8e56d6"></span>dev.to · 9:12 am · <span class="gate-ok">✅</span></div></div>
+      <div class="pc"><div class="ttl">Filtered search benchmark</div><div class="row"><span class="dot" style="background:#4c7ef3"></span>LinkedIn · 9:00 am · <span class="gate-ok">✅</span></div></div>
     </div>
     <div class="col"><h4><span class="dot" style="background:var(--d-team)"></span>Scheduled<span class="c">1</span></h4>
-      <div class="pc"><div class="ttl">Demo: route changes the moment they happen</div><div class="row"><span class="dot" style="background:#d33"></span>YouTube · tomorrow</div></div>
+      <div class="pc"><div class="ttl">Demo: rerun the benchmark on your laptop</div><div class="row"><span class="dot" style="background:#d33"></span>YouTube · tomorrow</div></div>
     </div>
     <div class="col"><h4><span class="dot" style="background:var(--ok)"></span>Published<span class="c">41</span></h4>
-      <div class="pc"><div class="ttl">Ordering without a global lock</div><div class="row"><span class="dot" style="background:#9c8fa7"></span>Blog · 418 reads</div></div>
-      <div class="pc"><div class="ttl">mozie-examples repo</div><div class="row"><span class="dot" style="background:#6a5e73"></span>GitHub · 212★</div></div>
+      <div class="pc"><div class="ttl">Why filtered vector search gets slow</div><div class="row"><span class="dot" style="background:#9c8fa7"></span>Blog · 418 reads</div></div>
+      <div class="pc"><div class="ttl">filtered-search-benchmark repo</div><div class="row"><span class="dot" style="background:#6a5e73"></span>GitHub · 212★</div></div>
     </div>
   </div>
-  <p class="note">Illustrative cards for Mozie as the example company. The <b>Go-live gate</b> formula blocks a post until the blog, doc or repo it links to has a live URL on its problem page.</p>
+  <p class="note">Illustrative cards for a vector-database team, no real company. The <b>Go-live gate</b> formula blocks a post until the blog, doc or repo it links to has a live URL on its problem page.</p>
 </div></section>
 
 <section id="slack"><div class="wrap">
   <div class="eyebrow">What your team sees</div>
   <h2>Two Slack messages a day, edited in place</h2>
   <p class="sub">The channel stays quiet: later runs update the same message instead of posting new ones. Every message is written to a Notion preview first, so you can run in preview-only mode until it reads right.</p>
-  <div class="two">
+  <div class="stack">
+    <div class="cap"><b>Message 1 · 📊 Daily digest</b> · posted 6:00, edited at 13:00 and 18:00 as posts go live</div>
     <div class="card slack"><div class="hdr"><span class="av"></span><span class="nm">Content Hub</span><span class="tm">6:02 AM</span></div>
       <div class="msg">
-        <p><b>📊 Mozie daily digest · Tue 8 Dec</b></p>
+        <p><b>📊 Daily digest · Tue 8 Dec</b></p>
         <p><span class="num">12,480</span> social impressions (▲ +1,236 since yesterday) across 41 live posts · 2,310 website page views (▲ +188)</p>
         <p><b>🆕 Posted in the last 24 h:</b> 3 posts · <a class="lnk">X</a> · <a class="lnk">LinkedIn</a> · <a class="lnk">dev.to</a></p>
         <p><b>📅 Today's posts</b> (updated through the day)</p>
-        <ul><li>9:00 am · <b>LinkedIn</b> · <a class="lnk">Footprint benchmark</a> · ✅ posted</li><li>9:12 am · <b>dev.to</b> · <a class="lnk">Per-record ordering</a> · 🕒 approved</li><li>10:00 am · <b>Hacker News</b> · <a class="lnk">Ask HN: testing rebalancing</a> · ⏳ to post by hand · <a class="lnk">Post now</a></li></ul>
+        <ul><li>9:00 am · <b>LinkedIn</b> · <a class="lnk">Filtered search benchmark</a> · ✅ posted</li><li>9:12 am · <b>dev.to</b> · <a class="lnk">Pre- vs post-filtering</a> · 🕒 approved</li><li>10:00 am · <b>Hacker News</b> · <a class="lnk">Show HN: filtered-search benchmark</a> · ⏳ to post by hand · <a class="lnk">Post now</a></li></ul>
         <p><b>⏳ Up next:</b> 4 scheduled · 3 ready · 5 in review · 1 changes needed</p>
-        <p><b>📈 Top movers:</b> <a class="lnk">X · Replay demo</a> +540</p>
+        <p><b>📈 Top movers:</b> <a class="lnk">X · Benchmark thread</a> +540</p>
         <p>👉 <b>Content Hub in Notion:</b> <a class="lnk">all posts & pipeline</a> · <a class="lnk">📡 Live signals</a></p>
         <div class="ed">(edited) updated 1:31 pm</div>
       </div></div>
+    <div class="cap"><b>Message 2 · 📡 Live signals</b> · posted 6:30, edited at 7:10 when the laptop adds X, LinkedIn and YouTube</div>
     <div class="card slack"><div class="hdr"><span class="av"></span><span class="nm">Content Hub</span><span class="tm">6:34 AM</span></div>
       <div class="msg">
-        <p><b>📡 Mozie live signals · Tue 8 Dec</b></p>
+        <p><b>📡 Live signals · Tue 8 Dec</b></p>
         <p><b>🆕 New today: 5 conversations.</b> Each has a draft reply in Notion: edit it, post it yourself, then move it to <b>Engaged</b>.</p>
         <p><b>🔴 High</b></p>
-        <ul><li><b>Reddit</b> · <a class="lnk">Anyone tried Mozie for edge ingestion?</a> (14 upvotes) · <b>Reply</b> answer the footprint question · <a class="lnk">draft</a></li></ul>
+        <ul><li><b>Reddit</b> · <a class="lnk">Filtered search got 10× slower at 5M vectors</a> (14 upvotes) · <b>Reply</b> explain pre- vs post-filtering · <a class="lnk">draft</a></li></ul>
         <p><b>🟡 Medium</b></p>
-        <ul><li><b>Stack Overflow</b> · <a class="lnk">Consumer lag spikes after deploy</a> · <b>Answer</b> · <a class="lnk">draft</a></li><li><b>X</b> · <a class="lnk">What do you use for local dev?</a> (22 likes) · <b>Reply</b> · <a class="lnk">draft</a></li></ul>
+        <ul><li><b>Stack Overflow</b> · <a class="lnk">HNSW recall drops after many deletes</a> · <b>Answer</b> · <a class="lnk">draft</a></li><li><b>X</b> · <a class="lnk">What vector DB do you run for local dev?</a> (22 likes) · <b>Reply</b> · <a class="lnk">draft</a></li></ul>
         <p><b>💬 Replies on our posts: 1</b> · LinkedIn · 1 unanswered</p>
-        <p><b>👀 Competitor watch:</b> one launch, one pricing post. <b>So what for us:</b> their storage post asks the question we answer.</p>
+        <p><b>👀 Competitor watch:</b> one launch, one pricing post. <b>So what for us:</b> their filtering post asks the question our benchmark answers.</p>
         <div class="ed">Updated 7:14 am: X, LinkedIn and YouTube checked from the laptop.</div>
       </div></div>
   </div>
-  <p class="note">Mozie as the example company; the numbers are made up. The exact line-by-line format lives in the routine prompts: <a href="https://github.com/psinglap/warmgraph/tree/main/slack-digest">slack-digest/</a>.</p>
+  <p class="note">Format only: a vector-database team as the example, made-up numbers, no real company. The exact line-by-line format lives in the routine prompts: <a href="https://github.com/psinglap/warmgraph/tree/main/slack-digest">slack-digest/</a>.</p>
 </div></section>
 
 <section id="routines"><div class="wrap">
@@ -471,7 +475,7 @@ RESULT: DONE
   <h2>Live in an afternoon</h2>
   <div class="start">
     <div class="card st2"><span class="n">1</span><div><h3>Duplicate the Notion board</h3><p>Open the <a href="https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242">template</a> and click Duplicate. Then share it with your Notion connection and copy the database ids (<a href="https://github.com/psinglap/warmgraph/tree/main/notion-template">notion-template/</a>).</p></div></div>
-    <div class="card st2"><span class="n">2</span><div><h3>Add 10–20 signal tags and edit the Playbook</h3><p>Phrases in the words your users actually write; your names and voice in the Playbook.</p></div></div>
+    <div class="card st2"><span class="n">2</span><div><h3>Generate signal tags, then edit the Playbook</h3><p>Tags are found live from your website URL and persona, in the words your users actually write. Add your own any time. Your names and voice go in the Playbook.</p></div></div>
     <div class="card st2"><span class="n">3</span><div><h3>Connect your accounts in Composio</h3><p>Notion, Slack, Reddit, dev.to, GitHub, Google Analytics, YouTube. Your own accounts; nothing ships with credentials.</p></div></div>
     <div class="card st2"><span class="n">4</span><div><h3>Create the routines</h3><p>Paste each prompt, fill the placeholders, run once with DRY_RUN, then turn it on. <a href="https://github.com/psinglap/warmgraph/tree/main/claude-routines">claude-routines/</a></p></div></div>
     <div class="card st2"><span class="n">5</span><div><h3>Optional: the laptop job and the app</h3><p>Install the launchd job for X and LinkedIn; run the app for the market map. <a href="https://github.com/psinglap/warmgraph/tree/main/laptop-job">laptop-job/</a> · <a href="https://github.com/psinglap/warmgraph/tree/main/app">app/</a></p></div></div>

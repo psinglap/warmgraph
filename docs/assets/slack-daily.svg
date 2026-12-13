@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="475" viewBox="0 0 920 475" role="img" aria-label="Slack message: daily digest">
+<rect x="0.5" y="0.5" width="919" height="474" rx="10" fill="#ffffff" stroke="#dddddd"/>
+<path d="M0.5 10.5a10 10 0 0 1 10-10h899a10 10 0 0 1 10 10v32H0.5z" fill="#f8f8f8"/>
+<line x1="0" y1="42.5" x2="920" y2="42.5" stroke="#dddddd"/>
+<text x="20" y="27" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#1d1c1d"># content-hub</text>
+<text x="900" y="27" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="13" fill="#616061" text-anchor="end">Slack</text>
+<rect x="24" y="62" width="44" height="44" rx="8" fill="#4a154b"/>
+<text x="46" y="91" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">W</text>
+<text x="86" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="15"><tspan font-weight="800" fill="#1d1c1d">Content Hub</tspan><tspan dx="56" font-size="12" fill="#616061">6:02 AM</tspan></text>
+<rect x="199" y="66" width="30" height="16" rx="3" fill="#e8e8e8"/>
+<text x="214" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#616061" text-anchor="middle">APP</text>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="15" fill="#1d1c1d">
+<text x="86" y="114"><tspan font-weight="700">📊 Daily digest · Tue 8 Dec</tspan></text>
+<text x="86" y="151">12,480 social impressions (▲ +1,236 since yesterday) across 41 live posts</text>
+<text x="86" y="178">2,310 website page views (▲ +188) · 6 posts planned this week, 2 on hold until their proof is live</text>
+<text x="86" y="205"><tspan font-weight="700">🆕 Posted in the last 24 h: </tspan>3 posts · <tspan fill="#1264a3">X</tspan> · <tspan fill="#1264a3">LinkedIn</tspan> · <tspan fill="#1264a3">dev.to</tspan></text>
+<text x="86" y="242"><tspan font-weight="700">📅 Today&#x27;s posts</tspan><tspan fill="#616061">  (updated through the day in this same message)</tspan></text>
+<text x="102" y="269">•  9:00 am · <tspan font-weight="700">LinkedIn</tspan> · <tspan fill="#1264a3">Filtered search benchmark</tspan> · ✅ posted</text>
+<text x="102" y="296">•  9:12 am · <tspan font-weight="700">dev.to</tspan> · <tspan fill="#1264a3">Pre- vs post-filtering, explained</tspan> · 🕒 approved</text>
+<text x="102" y="323">•  10:00 am · <tspan font-weight="700">Hacker News</tspan> · <tspan fill="#1264a3">Show HN: filtered-search benchmark</tspan> · ⏳ post by hand · <tspan fill="#1264a3">Post now</tspan></text>
+<text x="86" y="360"><tspan font-weight="700">⏳ Up next: </tspan>4 scheduled · 3 ready to go live · 5 in review · 1 changes needed</text>
+<text x="86" y="387"><tspan font-weight="700">📈 Top movers: </tspan><tspan fill="#1264a3">X · Benchmark thread</tspan> +540 · <tspan fill="#1264a3">LinkedIn · Filtered search benchmark</tspan> +312</text>
+<text x="86" y="414">👉 <tspan font-weight="700">Content Hub in Notion: </tspan><tspan fill="#1264a3">all posts &amp; pipeline</tspan> · <tspan fill="#1264a3">📡 Live signals</tspan></text>
+<text x="86" y="445" font-size="13" fill="#616061">(edited)  Updated 1:31 pm by the today&#x27;s posts check</text>
+</g>
+</svg>

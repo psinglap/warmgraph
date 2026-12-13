@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="502" viewBox="0 0 920 502" role="img" aria-label="Slack message: live signals">
+<rect x="0.5" y="0.5" width="919" height="501" rx="10" fill="#ffffff" stroke="#dddddd"/>
+<path d="M0.5 10.5a10 10 0 0 1 10-10h899a10 10 0 0 1 10 10v32H0.5z" fill="#f8f8f8"/>
+<line x1="0" y1="42.5" x2="920" y2="42.5" stroke="#dddddd"/>
+<text x="20" y="27" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#1d1c1d"># content-hub</text>
+<text x="900" y="27" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="13" fill="#616061" text-anchor="end">Slack</text>
+<rect x="24" y="62" width="44" height="44" rx="8" fill="#4a154b"/>
+<text x="46" y="91" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">W</text>
+<text x="86" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="15"><tspan font-weight="800" fill="#1d1c1d">Content Hub</tspan><tspan dx="56" font-size="12" fill="#616061">6:34 AM</tspan></text>
+<rect x="199" y="66" width="30" height="16" rx="3" fill="#e8e8e8"/>
+<text x="214" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#616061" text-anchor="middle">APP</text>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Lato,Helvetica,Arial,sans-serif" font-size="15" fill="#1d1c1d">
+<text x="86" y="114"><tspan font-weight="700">📡 Live signals · Tue 8 Dec</tspan></text>
+<text x="86" y="151"><tspan font-weight="700">🆕 New today: 5 conversations. </tspan></text>
+<text x="86" y="178">Each has a draft reply in Notion: edit it, post it yourself, then move it to <tspan font-weight="700">Engaged</tspan>.</text>
+<text x="86" y="215"><tspan font-weight="700">🔴 High</tspan></text>
+<text x="102" y="242">•  <tspan font-weight="700">Reddit</tspan> · <tspan fill="#1264a3">Filtered search got 10× slower at 5M vectors</tspan> (14 upvotes) · <tspan font-weight="700">Reply</tspan> · <tspan fill="#1264a3">draft</tspan></text>
+<text x="86" y="269"><tspan font-weight="700">🟡 Medium</tspan></text>
+<text x="102" y="296">•  <tspan font-weight="700">Stack Overflow</tspan> · <tspan fill="#1264a3">HNSW recall drops after many deletes</tspan> · <tspan font-weight="700">Answer</tspan> · <tspan fill="#1264a3">draft</tspan></text>
+<text x="102" y="323">•  <tspan font-weight="700">GitHub</tspan> · <tspan fill="#1264a3">Upsert latency spikes during index build</tspan> · <tspan font-weight="700">Reply</tspan> · <tspan fill="#1264a3">draft</tspan></text>
+<text x="102" y="350">•  <tspan font-weight="700">X</tspan> · <tspan fill="#1264a3">What vector DB do you run for local dev?</tspan> (22 likes) · <tspan font-weight="700">Reply</tspan> · <tspan fill="#1264a3">draft</tspan></text>
+<text x="86" y="387"><tspan font-weight="700">💬 Replies on our posts: 1</tspan> · LinkedIn · &quot;did you test with payload indexes?&quot;</text>
+<text x="86" y="414"><tspan font-weight="700">👀 Competitor watch: </tspan>one launch, one pricing post.</text>
+<text x="86" y="441"><tspan font-weight="700">So what for us: </tspan>their filtering post asks the question our benchmark answers.</text>
+<text x="86" y="472" font-size="13" fill="#616061">(edited)  Updated 7:14 am: X, LinkedIn and YouTube checked from the laptop</text>
+</g>
+</svg>

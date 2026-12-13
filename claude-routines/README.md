@@ -35,7 +35,7 @@ The exact format of each message is written out in its prompt.
 
 1. **Duplicate the Notion template** (the Warmgraph content hub). It contains these databases and pages, with the property names the prompts expect: Channel Posts, Engagement Log, Slack digest preview, Live signals, Signal tags, Problems & use cases, Problem threads, and the playbook page "📌 Playbook: how Claude works with posts". If you build your own, keep the same property names and select options, or edit the prompts to match.
 2. **Connect Composio** at claude.ai (Settings → Connectors) and, inside Composio, connect: Notion, Slack, Reddit, dev.to, GitHub, Google Analytics, YouTube, and Hashnode if you use it. Bright Data is optional (routine 02's watchlist).
-3. **Fill the Signal tags database** with your search phrases. Routine 02 searches only what is in there, so the team can change what is searched without touching the prompt.
+3. **Fill the Signal tags database.** The [problem-signals skill](../skills/problem-signals/SKILL.md) generates the tags live from your website URL and persona; people can add or edit any tag. Routine 02 searches only what is in there, so the team can change what is searched without touching the prompt.
 
 ## Create the routines
 
