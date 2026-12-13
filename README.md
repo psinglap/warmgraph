@@ -1,18 +1,19 @@
 # Warmgraph
 
-**Find the conversations that matter, reply well, and publish on time.**
+**Pre-sales customer engagement from live signals.**
 
-A free, open-source go-to-market loop for developer products. Claude does the searching, drafting, publishing and
-reporting; a person decides what gets said.
+Warmgraph finds the people already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
+dev.to, YouTube, X and LinkedIn, and helps you show up with an honest, useful answer before they ever talk to sales.
+Claude does the searching, drafting, publishing and reporting; a person approves every word. Free and open source.
 
 🌐 **Website:** https://psinglap.github.io/warmgraph/ · 📋 **Notion template:** [duplicate it](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242) ·
 💬 **Slack digest:** [slack-digest/](slack-digest/) · 🤖 **Routines:** [claude-routines/](claude-routines/) ·
 💻 **Laptop job:** [laptop-job/](laptop-job/)
 
-> **What we believe about GTM**
-> 1. GTM is conveying your positioning as accurately and honestly as possible. No sales skill involved.
-> 2. Credibility is way more important than sales.
-> 3. Put yourself in the other person's shoes and figure out what they want.
+> **How Warmgraph thinks about pre-sales**
+> - **Your positioning, told straight, is the whole job.** No sales script, no pitch deck voice.
+> - **Earn trust first; pipeline follows.** A credible answer today beats a pushy one that gets ignored.
+> - **Start from what they need, not what you sell.** Read their setup, their words, their deadline, then help.
 >
 > So posts go out only when the proof (blog, doc, repo) is live, Honest-only tags never pitch, replies help first,
 > benchmarks show where you lose, and a person approves everything public.
