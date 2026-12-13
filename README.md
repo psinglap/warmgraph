@@ -1,6 +1,6 @@
 # Warmgraph
 
-**Problem-first pre-sales customer engagement.** Build trust by understanding what your customers actually need.
+**Problem-first pre-sales customer engagement.** Build trust by focusing on your customers' most critical problem, and bringing them the right solution at the moment they need it.
 
 Warmgraph finds the customers already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
 dev.to, YouTube, X and LinkedIn, and helps you answer with something honest and genuinely useful.
