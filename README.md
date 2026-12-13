@@ -1,6 +1,6 @@
 # Warmgraph
 
-**Build trust by putting yourself in your customer's shoes.** Pre-sales customer engagement from live signals.
+**Build trust by putting yourself in your customer's shoes.** Problem-first pre-sales engagement from live signals.
 
 Warmgraph finds the people already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
 dev.to, YouTube, X and LinkedIn, and helps you answer with something honest and genuinely useful.
