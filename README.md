@@ -1,6 +1,6 @@
 # Warmgraph
 
-**Problem-first pre-sales engagement from live signals.** Build trust by understanding what your customers actually need.
+**Problem-first pre-sales customer engagement.** Build trust by understanding what your customers actually need.
 
 Warmgraph finds the people already describing the problem you solve, on Reddit, Hacker News, GitHub, Stack Overflow,
 dev.to, YouTube, X and LinkedIn, and helps you answer with something honest and genuinely useful.
