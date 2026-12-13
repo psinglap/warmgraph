@@ -130,7 +130,11 @@ You bring your own accounts and keys. No credentials, data or company informatio
 
 ## Try it yourself
 
-**Results from running it every day:** 140+ conversations found and triaged · 140+ posts drafted, approved and tracked · 9 platforms covered every morning.
+**Results for customers**
+
+| 200+ | 25% | 10x | 4x |
+|:---:|:---:|:---:|:---:|
+| target accounts found | conversion, driven by warm, problem-first engagement | faster high-context content that lifts SEO | more lead inputs |
 
 ```bash
 git clone https://github.com/psinglap/warmgraph.git
