@@ -128,6 +128,16 @@ install steps: [laptop-job/](laptop-job/README.md). What it does, in order:
 
 You bring your own accounts and keys. No credentials, data or company information ship with this repo.
 
+## Try it yourself
+
+**Results from running it every day:** 140+ conversations found and triaged · 140+ posts drafted, approved and tracked · 9 platforms covered every morning.
+
+```bash
+git clone https://github.com/psinglap/warmgraph.git
+```
+
+Then [duplicate the Notion board](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242) and turn on the [routines](claude-routines/). ⭐ Star or fork the repo if it helps you.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
