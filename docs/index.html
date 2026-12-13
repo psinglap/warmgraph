@@ -227,6 +227,25 @@ table.bt small{display:block;color:var(--text-3);font-size:11px}
 .fda a{color:var(--lift);text-decoration:none;font-weight:600}[data-theme="dark"] .fda a{color:var(--accent)}
 .copy{font:600 12px Inter,sans-serif;padding:4px 10px;border-radius:7px;border:1px solid var(--border);background:var(--surface);color:var(--text-2);cursor:pointer}
 .copy.ok{color:var(--ok);border-color:var(--ok)}
+.sk{display:grid;grid-template-columns:220px 1fr;margin-top:28px;border-radius:14px;overflow:hidden;border:1px solid var(--border);box-shadow:0 18px 50px rgba(34,24,42,.16);background:#fff;color:#1d1c1d;font:14px/1.46 -apple-system,BlinkMacSystemFont,"Segoe UI",Lato,sans-serif}
+@media(max-width:760px){.sk{grid-template-columns:1fr}.sk-side{display:none}}
+.sk-side{background:#3f0e40;color:#cfc3cf;padding:14px 0;font-size:14px}
+.sk-ws{color:#fff;font-weight:800;font-size:16px;padding:0 16px 12px;border-bottom:1px solid rgba(255,255,255,.12)}.sk-ws span{opacity:.6;font-size:12px}
+.sk-nav{display:grid;padding:10px 0}.sk-nav span,.sk-ch{padding:3px 16px}
+.sk-h{padding:14px 16px 4px;font-size:13px;opacity:.75}
+.sk-ch.on{background:#1164a3;color:#fff;font-weight:700}
+.sk-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2bac76;margin-right:7px}
+.sk-main{display:flex;flex-direction:column;min-width:0}
+.sk-top{display:flex;align-items:baseline;gap:12px;padding:12px 20px;border-bottom:1px solid #e8e8e8}.sk-top b{font-size:17px;font-weight:900}.sk-top span{font-size:13px;color:#616061}
+.sk-feed{padding:8px 0 4px}
+.sk-sep{display:flex;align-items:center;gap:10px;margin:14px 20px 6px;font-size:12.5px;font-weight:700;color:#616061}.sk-sep:before,.sk-sep:after{content:"";flex:1;height:1px;background:#e8e8e8}.sk-sep span{border:1px solid #e0e0e0;border-radius:24px;padding:3px 12px;background:#fff}
+.sk-msg{display:flex;gap:10px;padding:8px 20px}.sk-msg:hover{background:#f8f8f8}
+.sk-av{flex:none;width:38px;height:38px;border-radius:8px;background:linear-gradient(135deg,#7b3d7d,#cfd11a);color:#fff;font-weight:800;display:grid;place-items:center}
+.sk-body{min-width:0;flex:1}
+.sk-who b{font-weight:900}.sk-app{font-size:10px;font-weight:700;background:#e8e8e8;color:#616061;border-radius:3px;padding:1px 4px;margin:0 6px}.sk-tm{font-size:12px;color:#616061}
+.sk .msg p{margin:4px 0}.sk .msg ul{list-style:none;margin:2px 0 6px}.sk .msg li{padding-left:16px;position:relative;margin:2px 0}.sk .msg li:before{content:"•";position:absolute;left:4px}
+.sk .lnk{color:#1264a3;text-decoration:none}.sk .ed{font-size:12px;color:#616061;margin-top:4px}
+.sk-input{margin:8px 20px 16px;border:1px solid #bbb;border-radius:8px;padding:11px 14px;color:#8a8a8a;font-size:14px}
 .steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .steps span{font-size:11px;padding:4px 9px;border-radius:999px;border:1px solid var(--border);color:var(--text-3);transition:all .3s}
 .steps span.on{background:var(--text);color:var(--bg);border-color:var(--text)}
@@ -438,10 +457,19 @@ table.bt small{display:block;color:var(--text-3);font-size:11px}
   <div class="eyebrow">What your team sees</div>
   <h2>Two Slack messages a day, edited in place</h2>
   <p class="sub">The channel stays quiet: later runs update the same message instead of posting new ones. Every message is written to a Notion preview first, so you can run in preview-only mode until it reads right.</p>
-  <div class="stack">
-    <div class="cap"><b>Message 1 · 📊 Daily digest</b> · posted 6:00, edited at 13:00 and 18:00 as posts go live</div>
-    <div class="card slack"><div class="hdr"><span class="av"></span><span class="nm">Content Hub</span><span class="tm">6:02 AM</span></div>
-      <div class="msg">
+  <div class="sk">
+      <aside class="sk-side">
+        <div class="sk-ws">Your team <span>▾</span></div>
+        <div class="sk-nav"><span>🔔 Activity</span><span>💬 Threads</span></div>
+        <div class="sk-h">Channels</div>
+        <div class="sk-ch"># general</div><div class="sk-ch on"># content-hub</div><div class="sk-ch"># engineering</div><div class="sk-ch"># launches</div>
+        <div class="sk-h">Apps</div><div class="sk-ch"><i class="sk-dot"></i>Content Hub</div>
+      </aside>
+      <div class="sk-main">
+        <div class="sk-top"><b># content-hub</b><span>Warmgraph digests · edited in place, never spammed</span></div>
+        <div class="sk-feed">
+          <div class="sk-sep"><span>Today · 📊 Daily digest, posted 6:00, edited at 13:00 and 18:00</span></div>
+          <div class="sk-msg"><div class="sk-av">W</div><div class="sk-body"><div class="sk-who"><b>Content Hub</b><span class="sk-app">APP</span><span class="sk-tm">6:02 AM</span></div><div class="msg">
         <p><b>📊 Daily digest · Tue 8 Dec</b></p>
         <p><span class="num">12,480</span> social impressions (▲ +1,236 since yesterday) across 41 live posts · 2,310 website page views (▲ +188)</p>
         <p><b>🆕 Posted in the last 24 h:</b> 3 posts · <a class="lnk">X</a> · <a class="lnk">LinkedIn</a> · <a class="lnk">dev.to</a></p>
@@ -451,10 +479,9 @@ table.bt small{display:block;color:var(--text-3);font-size:11px}
         <p><b>📈 Top movers:</b> <a class="lnk">X · Benchmark thread</a> +540</p>
         <p>👉 <b>Content Hub in Notion:</b> <a class="lnk">all posts & pipeline</a> · <a class="lnk">📡 Live signals</a></p>
         <div class="ed">(edited) updated 1:31 pm</div>
-      </div></div>
-    <div class="cap"><b>Message 2 · 📡 Live signals</b> · posted 6:30, edited at 7:10 when the laptop adds X, LinkedIn and YouTube</div>
-    <div class="card slack"><div class="hdr"><span class="av"></span><span class="nm">Content Hub</span><span class="tm">6:34 AM</span></div>
-      <div class="msg">
+          </div></div></div>
+          <div class="sk-sep"><span>📡 Live signals, posted 6:30, edited at 7:10 by the laptop job</span></div>
+          <div class="sk-msg"><div class="sk-av">W</div><div class="sk-body"><div class="sk-who"><b>Content Hub</b><span class="sk-app">APP</span><span class="sk-tm">6:34 AM</span></div><div class="msg">
         <p><b>📡 Live signals · Tue 8 Dec</b></p>
         <p><b>🆕 New today: 5 conversations.</b> Each has a draft reply in Notion: edit it, post it yourself, then move it to <b>Engaged</b>.</p>
         <p><b>🔴 High</b></p>
@@ -464,8 +491,11 @@ table.bt small{display:block;color:var(--text-3);font-size:11px}
         <p><b>💬 Replies on my posts: 1</b> · LinkedIn · 1 unanswered</p>
         <p><b>👀 Competitor watch:</b> one launch, one pricing post. <b>So what for me:</b> their filtering post asks the question my benchmark answers.</p>
         <div class="ed">Updated 7:14 am: X, LinkedIn and YouTube checked from the laptop.</div>
-      </div></div>
-  </div>
+          </div></div></div>
+        </div>
+        <div class="sk-input">Message #content-hub</div>
+      </div>
+    </div>
   <p class="note">Format only: a vector-database team as the example, made-up numbers, no real company. The exact line-by-line format lives in the routine prompts: <a href="https://github.com/psinglap/warmgraph/tree/main/slack-digest">slack-digest/</a>.</p>
 </div></section>
 
