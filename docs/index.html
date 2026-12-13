@@ -165,6 +165,47 @@ table.stage tr:last-child td{border-bottom:0}
 footer{padding:40px 0 60px;color:var(--text-3);font-size:13px;border-top:1px solid var(--border);margin-top:40px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .note{font-size:12.5px;color:var(--text-3);margin-top:12px}
+
+/* principles */
+.principles{padding:8px 0 40px}
+.pr-wrap{background:var(--main);color:var(--on-main);border-radius:22px;padding:40px 40px 34px;position:relative;overflow:hidden}
+[data-theme="dark"] .pr-wrap{background:#241c30;color:#eceaf2}
+.pr-wrap:after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(207,209,26,.35),transparent 70%)}
+.pr-wrap .eyebrow{color:#cfd11a}
+.pr-wrap h2{color:inherit;margin-top:8px;max-width:760px}
+.pr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px;position:relative;z-index:1}
+@media(max-width:900px){.pr{grid-template-columns:1fr}}
+.pr .q{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:20px}
+.pr .q .k{font-size:28px;line-height:1;color:#cfd11a;font-weight:800}
+.pr .q h3{font-size:17px;margin-top:10px;line-height:1.35;color:inherit}
+.pr .q p{font-size:13.5px;margin-top:10px;opacity:.78}
+/* loop image */
+.loopimg{margin-top:28px;padding:10px;overflow-x:auto}
+.loopimg img{display:block;width:100%;min-width:900px;height:auto;border-radius:16px}
+/* research run */
+.rr{display:grid;grid-template-columns:1fr 1.15fr;gap:16px;margin-top:28px}
+@media(max-width:960px){.rr{grid-template-columns:1fr}}
+.feed{padding:20px;background:#17121c;color:#e9e3ef;border-radius:14px;font:12.5px/1.75 ui-monospace,Menlo,monospace;min-height:420px}
+.feed .l{opacity:0;transform:translateY(4px);transition:opacity .35s,transform .35s}
+.feed .l.on{opacity:1;transform:none}
+.feed .g{color:#cfd11a}.feed .m{color:#9c8fa7}.feed .ok{color:#43c98c}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.ctr{background:rgba(255,255,255,.06);border-radius:10px;padding:10px 12px}
+.ctr b{display:block;font:700 22px/1.2 Inter,sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+.ctr span{font-size:11px;color:#9c8fa7;font-family:Inter,sans-serif}
+.bench{padding:18px 20px}
+table.bt{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px}
+table.bt th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--text-3);padding:8px 6px;border-bottom:1px solid var(--border)}
+table.bt td{padding:9px 6px;border-bottom:1px solid var(--border);color:var(--text-2);vertical-align:top}
+table.bt td:first-child{color:var(--text);font-weight:600}
+table.bt small{display:block;color:var(--text-3);font-size:11px}
+.np{color:var(--crit);font-weight:600}
+.gap{margin-top:14px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 18%,transparent);font-size:13px}
+.blog{margin-top:14px;padding:16px 18px;border:1px solid var(--border);border-radius:12px;background:var(--surface-2)}
+.blog .ttl{font-weight:700;font-size:15.5px;line-height:1.35;margin-top:4px}
+.blog ol{margin:8px 0 0 18px;font-size:12.5px;color:var(--text-2)}
+.blog ol li{margin:3px 0}
+.blog .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 </style>
 </head>
 <body>
@@ -172,7 +213,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <nav class="top"><div class="wrap">
   <a class="brand" href="#"><span class="glyph"></span>Warmgraph</a>
   <div class="links">
+    <a class="hide-sm" href="#principles">Why</a>
     <a class="hide-sm" href="#loop">How it works</a>
+    <a class="hide-sm" href="#research">Example</a>
     <a class="hide-sm" href="#day">A day</a>
     <a class="hide-sm" href="#notion">Notion board</a>
     <a class="hide-sm" href="#slack">Slack digest</a>
@@ -204,19 +247,63 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </div></header>
 
+<section class="principles" id="principles"><div class="wrap"><div class="pr-wrap">
+  <div class="eyebrow">What we believe about GTM</div>
+  <h2>No sales skill involved. Just your positioning, told accurately and honestly, to people who need it.</h2>
+  <div class="pr">
+    <div class="q"><div class="k">01</div><h3>GTM is conveying your positioning as accurately and honestly as possible.</h3><p>Warmgraph publishes only when the proof is live: a post can't go out until the blog, doc or repo it links to exists. Benchmarks list every competitor's test conditions, and show where you lose too.</p></div>
+    <div class="q"><div class="k">02</div><h3>Credibility is way more important than sales.</h3><p>Signal tags marked <b>Honest-only</b> never pitch the product. No links in Reddit or Stack Overflow replies. A quality gate drops weak matches, and zero results is a valid morning.</p></div>
+    <div class="q"><div class="k">03</div><h3>Put yourself in the other person's shoes and figure out what they want.</h3><p>Every reply starts from the full post: their setup, their words, their deadline. Help first, step by step, with an example. A person reads and edits it before anything is said in public.</p></div>
+  </div>
+</div></div></section>
+
+
 <section id="loop"><div class="wrap">
   <div class="eyebrow">End to end</div>
-  <h2>One loop, six steps, two of them human</h2>
-  <p class="sub">Claude does the searching, drafting, publishing and reporting. A person decides what to say and when it goes live. Nothing public happens without that click.</p>
-  <div class="loop">
-    <div class="card step"><div class="n">1</div><h3>Listen</h3><p>Signal tags list what to watch: pain, switching, use cases, tech, moments, mentions of you.</p><div class="where">Notion · Signal tags</div></div>
-    <div class="card step"><div class="n">2</div><h3>Find</h3><p>Every morning, new posts, issues and questions that match, with a quality gate. Zero is a valid result.</p><div class="where">Cloud routine + laptop job</div></div>
-    <div class="card step"><div class="n">3</div><h3>Draft</h3><p>A reply for each conversation, and posts for each recurring problem, following your Playbook.</p><div class="where">Claude · Playbook</div></div>
-    <div class="card step person"><div class="n">4</div><h3>Approve</h3><p>A person edits the draft and posts replies by hand, or moves a post to <b>Ready to go live</b>.</p><div class="where">You · Notion board</div></div>
-    <div class="card step"><div class="n">5</div><h3>Publish</h3><p>Approved posts go out on schedule, only if the blog, doc or repo they link to is live.</p><div class="where">Posting routine · GitHub Actions</div></div>
-    <div class="card step person"><div class="n">6</div><h3>Report</h3><p>Two Slack messages a day, edited in place: engagement, today's posts, conversations to answer.</p><div class="where">Slack · Engagement Log</div></div>
+  <h2>One loop. Claude does the work, a person decides.</h2>
+  <p class="sub">Map the market once, then every day: listen, find, draft, approve, publish, report. What people engage with tunes the next round.</p>
+  <div class="card loopimg"><img src="assets/loop.svg" alt="Warmgraph loop: 0 Map the market, then 1 Listen with signal tags, 2 Find conversations on 8 platforms, 3 Draft replies, posts and blogs, 4 Approve by a person on the Notion board, 5 Publish only approved posts whose proof is live, 6 Report to Slack; engagement loops back to the tags."></div>
+</div></section>
+
+<section id="research"><div class="wrap">
+  <div class="eyebrow">Example run · from thousands of repos to one honest blog</div>
+  <h2>Live competitive benchmarking, then a blog worth reading</h2>
+  <p class="sub">Give the app a product website. It searches issues across every public GitHub repository for the problems your users describe, pulls adoption for each competitor's repos, collects every benchmark they've published with its test conditions, and finds what nobody has measured. That gap becomes a benchmark to run and a blog to write.</p>
+  <div class="rr">
+    <div class="feed" id="feed">
+      <div class="counters"><div class="ctr"><b data-to="6940">0</b><span>matching GitHub issues</span></div><div class="ctr"><b data-to="11">0</b><span>competitor repos tracked</span></div><div class="ctr"><b data-to="23">0</b><span>published benchmarks</span></div></div>
+      <div class="l"><span class="m">live run · acme-vector.example</span></div>
+      <div class="l"><span class="ok">✓</span> Profile: open-source vector database · 14 pain phrases</div>
+      <div class="l"><span class="ok">✓</span> Competitors: A, B, C · 11 public repos</div>
+      <div class="l"><span class="g">→</span> Searching issues on all public GitHub, 2023–2026…</div>
+      <div class="l">&nbsp;&nbsp;"slow index rebuild"&nbsp;&nbsp;&nbsp;2,410 issues <span class="g">▲ 2.4× since 2024</span></div>
+      <div class="l">&nbsp;&nbsp;"recall drops at scale" 1,876 issues</div>
+      <div class="l">&nbsp;&nbsp;"memory on small boxes" 1,302 issues</div>
+      <div class="l"><span class="ok">✓</span> Adoption: stars, 12-month growth, PyPI + npm downloads</div>
+      <div class="l"><span class="g">→</span> Collecting published benchmarks + conditions…</div>
+      <div class="l"><span class="ok">✓</span> 23 numbers from 3 vendors · hardware, dataset, settings kept</div>
+      <div class="l"><span class="g">!</span> Gap: nobody publishes rebuild time after heavy updates</div>
+      <div class="l"><span class="ok">✓</span> Problem page created · benchmark suggested · blog drafted</div>
+      <div class="l"><span class="m">→ Notion: Channel Posts · Draft · gate ⛔ until the benchmark repo is public</span></div>
+    </div>
+    <div class="card bench">
+      <div class="eyebrow">Benchmarks found · each with its conditions</div>
+      <table class="bt">
+        <tr><th>Metric</th><th>Competitor A</th><th>Competitor B</th><th>Competitor C</th></tr>
+        <tr><td>p95 query latency, 1M vectors</td><td>4 ms<small>32 vCPU, in memory</small></td><td>9 ms<small>8 vCPU, disk</small></td><td class="np">not published</td></tr>
+        <tr><td>Recall@10, 10M vectors</td><td>0.95<small>HNSW, m=32</small></td><td class="np">not published</td><td>0.91<small>IVF, 4096 lists</small></td></tr>
+        <tr><td>Rebuild after 1M updates</td><td class="np">not published</td><td class="np">not published</td><td class="np">not published</td></tr>
+      </table>
+      <div class="gap"><b>The gap:</b> "slow index rebuild" is the fastest-growing complaint on GitHub, and no vendor publishes it. Suggested benchmark: rebuild time after 1M updates, all four databases, the same 8 vCPU machine, a public repo anyone can rerun.</div>
+      <div class="blog">
+        <div class="eyebrow">Blog draft · Problems &amp; use cases → Channel Posts</div>
+        <div class="ttl">How long does a vector index take to rebuild after a million updates? We measured four databases on the same machine.</div>
+        <ol><li>The problem in users' own words, with three linked GitHub issues</li><li>The setup: one machine, one dataset, a repo to rerun it</li><li>Results, including the two cases where Acme is slower</li><li>How to choose for your workload</li></ol>
+        <div class="row"><span class="chip">Draft</span><span class="chip">Links to: Code</span><span class="chip" style="color:var(--crit)">⛔ Code is not live yet</span></div>
+      </div>
+    </div>
   </div>
-  <div class="legend"><span>Outlined steps need a person.</span><span>Everything is read-only on social platforms except what a person approved.</span></div>
+  <p class="note">Illustrative example: "Acme Vector" and Competitors A–C are made up, and so are the numbers. In a real run every number links to its source.</p>
 </div></section>
 
 <section id="day"><div class="wrap">
@@ -347,43 +434,6 @@ RESULT: DONE
   </div>
 </div></section>
 
-<section id="app"><div class="wrap">
-  <div class="eyebrow">Optional · the Warmgraph app</div>
-  <h2>Start from a URL: the market map, live</h2>
-  <p class="sub">The app in <span class="mono">app/</span> runs the research method from <span class="mono">gtm-phases/</span> and <span class="mono">skills/</span> as agents: enter a company website, watch each phase run, and get the profile, competitors, adoption, benchmarks, where to list, live signals, problems, people and target companies. Claude can drive it through MCP. The content side stays on the Notion board.</p>
-  <div class="card app">
-    <div class="rail">
-      <div style="display:flex;align-items:center;gap:9px;padding:4px 8px 6px;font-weight:750"><span class="glyph" style="width:20px;height:20px;border-radius:6px"></span>Warmgraph</div>
-      <div class="grp">Run</div>
-      <div class="it on"><span class="ico" style="background:var(--accent)"></span>Live run</div>
-      <div class="it"><span class="ico"></span>Today</div>
-      <div class="it"><span class="ico"></span>Signals</div>
-      <div class="grp">Market</div>
-      <div class="it"><span class="ico"></span>Profile</div>
-      <div class="it"><span class="ico"></span>Competitor map</div>
-      <div class="it"><span class="ico"></span>Adoption</div>
-      <div class="it"><span class="ico"></span>Benchmarks</div>
-      <div class="it"><span class="ico"></span>Distribution</div>
-      <div class="it"><span class="ico"></span>Problems</div>
-      <div class="it"><span class="ico"></span>People</div>
-      <div class="it"><span class="ico"></span>Companies</div>
-    </div>
-    <div class="appmain">
-      <div class="eyebrow">Live run · acme.example</div>
-      <h3 style="font-size:18px;margin-top:4px">Every agent, in order, as it runs</h3>
-      <div class="run">
-        <div class="card ph"><span class="st" style="background:var(--ok)">✓</span><b>Profile</b><span class="bar"><i style="width:100%"></i></span><span class="r">keywords, tags</span></div>
-        <div class="card ph"><span class="st" style="background:var(--ok)">✓</span><b>Competitors</b><span class="bar"><i style="width:100%"></i></span><span class="r">9 found</span></div>
-        <div class="card ph"><span class="st" style="background:var(--ok)">✓</span><b>Adoption</b><span class="bar"><i style="width:100%"></i></span><span class="r">repos, downloads</span></div>
-        <div class="card ph"><span class="st" style="background:var(--ok)">✓</span><b>Benchmarks</b><span class="bar"><i style="width:100%"></i></span><span class="r">6 to run</span></div>
-        <div class="card ph"><span class="st" style="background:var(--ok)">✓</span><b>Distribution</b><span class="bar"><i style="width:100%"></i></span><span class="r">11 listings</span></div>
-        <div class="card ph"><span class="st" style="background:var(--lift)">●</span><b>Live signals</b><span class="bar"><i style="width:62%"></i></span><span class="r">38 so far</span></div>
-        <div class="card ph"><span class="st" style="background:var(--surface-3);color:var(--text-3)">·</span><b>Problems</b><span class="bar"><i style="width:0"></i></span><span class="r">waiting</span></div>
-        <div class="card ph"><span class="st" style="background:var(--surface-3);color:var(--text-3)">·</span><b>People → Companies</b><span class="bar"><i style="width:0"></i></span><span class="r">waiting</span></div>
-      </div>
-    </div>
-  </div>
-</div></section>
 
 <section id="repo"><div class="wrap">
   <div class="eyebrow">What's in the repo</div>
@@ -438,6 +488,16 @@ RESULT: DONE
   var root=document.documentElement, saved=localStorage.getItem('wg_theme');
   if(saved){root.dataset.theme=saved}else if(matchMedia('(prefers-color-scheme: dark)').matches){root.dataset.theme='dark'}
   document.getElementById('theme').onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;localStorage.setItem('wg_theme',t)};
+})();
+
+(function(){
+  var feed=document.getElementById('feed'); if(!feed) return; var done=false;
+  function run(){ if(done) return; done=true;
+    var lines=feed.querySelectorAll('.l'); lines.forEach(function(l,i){ setTimeout(function(){l.classList.add('on')}, 250+i*380); });
+    feed.querySelectorAll('[data-to]').forEach(function(el){ var to=+el.dataset.to, t0=performance.now(), d=3600;
+      (function tick(t){ var k=Math.min(1,(t-t0)/d); el.textContent=Math.round(to*(1-Math.pow(1-k,3))).toLocaleString(); if(k<1) requestAnimationFrame(tick); })(t0); });
+  }
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(e,o){ if(e[0].isIntersecting){run();o.disconnect();} },{threshold:.3}).observe(feed); } else run();
 })();
 </script>
 </body>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="430" viewBox="0 0 1240 430" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Warmgraph loop: Map, Listen, Find, Draft, Approve, Publish, Report</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3a88"/><stop offset="1" stop-color="#cfd11a"/></linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7c3a88"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9c8fa7"/></marker>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#3c1950" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect width="1240" height="430" rx="22" fill="#f6f1fa"/>
+
+  <!-- market map feeder -->
+  <g filter="url(#s)">
+    <rect x="25" y="22" width="782" height="86" rx="14" fill="#220925"/>
+  </g>
+  <rect x="45" y="44" width="26" height="26" rx="8" fill="url(#g)"/>
+  <text x="84" y="55" font-size="11" font-weight="700" letter-spacing="1.3" fill="#cfd11a">0 · MAP THE MARKET (WARMGRAPH APP, OPTIONAL)</text>
+  <text x="84" y="76" font-size="14" fill="#ffffff">Searches issues across all public GitHub repos, pulls stars, growth and downloads for every</text>
+  <text x="84" y="95" font-size="14" fill="#ffffff">competitor repo, and collects their published benchmarks with test conditions.</text>
+  <text x="836" y="56" font-size="13" fill="#6a5e73">Finds the gaps nobody has measured:</text>
+  <text x="836" y="76" font-size="13" fill="#6a5e73">each one becomes a problem page,</text>
+  <text x="836" y="96" font-size="13" fill="#6a5e73">a benchmark to run and a blog to write.</text>
+
+  <path d="M110 108 L110 160" stroke="#9c8fa7" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#ag)"/>
+  <text x="120" y="139" font-size="12" fill="#6a5e73">keywords → tags</text>
+  <path d="M518 108 L518 160" stroke="#9c8fa7" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#ag)"/>
+  <text x="528" y="139" font-size="12" fill="#6a5e73">problems + benchmark gaps → blogs</text>
+
+  <!-- nodes -->
+  <g font-size="13" fill="#6a5e73">
+    <!-- 1 -->
+    <g filter="url(#s)"><rect x="25" y="166" width="170" height="160" rx="14" fill="#fff" stroke="#ebe3f3"/></g>
+    <circle cx="49" cy="192" r="13" fill="#f0eaf6"/><text x="49" y="197" font-size="13" font-weight="700" fill="#7c3a88" text-anchor="middle">1</text>
+    <text x="72" y="198" font-size="17" font-weight="700" fill="#22182a">Listen</text>
+    <text x="39" y="228">Signal tags: the words</text>
+    <text x="39" y="247">your users write when</text>
+    <text x="39" y="266">they need you</text>
+    <rect x="39" y="290" width="142" height="22" rx="11" fill="#f0eaf6"/><text x="110" y="305" font-size="11.5" text-anchor="middle">Notion · Signal tags</text>
+    <!-- 2 -->
+    <g filter="url(#s)"><rect x="229" y="166" width="170" height="160" rx="14" fill="#fff" stroke="#ebe3f3"/></g>
+    <circle cx="253" cy="192" r="13" fill="#f0eaf6"/><text x="253" y="197" font-size="13" font-weight="700" fill="#7c3a88" text-anchor="middle">2</text>
+    <text x="276" y="198" font-size="17" font-weight="700" fill="#22182a">Find</text>
+    <text x="243" y="228">New posts, issues and</text>
+    <text x="243" y="247">questions on 8 platforms,</text>
+    <text x="243" y="266">every morning</text>
+    <rect x="243" y="290" width="142" height="22" rx="11" fill="#f0eaf6"/><text x="314" y="305" font-size="11.5" text-anchor="middle">routine + laptop job</text>
+    <!-- 3 -->
+    <g filter="url(#s)"><rect x="433" y="166" width="170" height="160" rx="14" fill="#fff" stroke="#ebe3f3"/></g>
+    <circle cx="457" cy="192" r="13" fill="#f0eaf6"/><text x="457" y="197" font-size="13" font-weight="700" fill="#7c3a88" text-anchor="middle">3</text>
+    <text x="480" y="198" font-size="17" font-weight="700" fill="#22182a">Draft</text>
+    <text x="447" y="228">Replies, posts and blogs,</text>
+    <text x="447" y="247">help first, written to</text>
+    <text x="447" y="266">your Playbook</text>
+    <rect x="447" y="290" width="142" height="22" rx="11" fill="#f0eaf6"/><text x="518" y="305" font-size="11.5" text-anchor="middle">Claude · Playbook</text>
+    <!-- 4 human -->
+    <g filter="url(#s)"><rect x="637" y="166" width="170" height="160" rx="14" fill="#fff" stroke="#cfd11a" stroke-width="2.5"/></g>
+    <circle cx="661" cy="192" r="13" fill="#cfd11a"/><text x="661" y="197" font-size="13" font-weight="700" fill="#1b1420" text-anchor="middle">4</text>
+    <text x="684" y="198" font-size="17" font-weight="700" fill="#22182a">Approve</text>
+    <g transform="translate(772 182)"><circle cx="8" cy="5" r="4.5" fill="#220925"/><path d="M0 18 C0 11 16 11 16 18 Z" fill="#220925"/></g>
+    <text x="651" y="228">A person edits, posts</text>
+    <text x="651" y="247">replies by hand, moves</text>
+    <text x="651" y="266">posts to Ready to go live</text>
+    <rect x="651" y="290" width="142" height="22" rx="11" fill="#220925"/><text x="722" y="305" font-size="11.5" text-anchor="middle" fill="#fff">You · Notion board</text>
+    <!-- 5 -->
+    <g filter="url(#s)"><rect x="841" y="166" width="170" height="160" rx="14" fill="#fff" stroke="#ebe3f3"/></g>
+    <circle cx="865" cy="192" r="13" fill="#f0eaf6"/><text x="865" y="197" font-size="13" font-weight="700" fill="#7c3a88" text-anchor="middle">5</text>
+    <text x="888" y="198" font-size="17" font-weight="700" fill="#22182a">Publish</text>
+    <text x="855" y="228">Only approved posts, only</text>
+    <text x="855" y="247">if the blog or repo they</text>
+    <text x="855" y="266">link to is live (gate ✅)</text>
+    <rect x="855" y="290" width="142" height="22" rx="11" fill="#f0eaf6"/><text x="926" y="305" font-size="11.5" text-anchor="middle">posting routine</text>
+    <!-- 6 -->
+    <g filter="url(#s)"><rect x="1045" y="166" width="170" height="160" rx="14" fill="#fff" stroke="#ebe3f3"/></g>
+    <circle cx="1069" cy="192" r="13" fill="#f0eaf6"/><text x="1069" y="197" font-size="13" font-weight="700" fill="#7c3a88" text-anchor="middle">6</text>
+    <text x="1092" y="198" font-size="17" font-weight="700" fill="#22182a">Report</text>
+    <text x="1059" y="228">2 Slack messages a day,</text>
+    <text x="1059" y="247">edited in place; every</text>
+    <text x="1059" y="266">number logged</text>
+    <rect x="1059" y="290" width="142" height="22" rx="11" fill="#f0eaf6"/><text x="1130" y="305" font-size="11.5" text-anchor="middle">Slack · Engagement Log</text>
+  </g>
+
+  <!-- arrows between nodes -->
+  <g stroke="#7c3a88" stroke-width="2.2" fill="none" marker-end="url(#a)">
+    <path d="M197 246 L226 246"/><path d="M401 246 L430 246"/><path d="M605 246 L634 246"/>
+    <path d="M809 246 L838 246"/><path d="M1013 246 L1042 246"/>
+  </g>
+
+  <!-- loop back -->
+  <path d="M1130 328 L1130 372 Q1130 386 1116 386 L124 386 Q110 386 110 372 L110 332" stroke="#7c3a88" stroke-width="2.2" fill="none" marker-end="url(#a)"/>
+  <rect x="370" y="373" width="500" height="26" rx="13" fill="#f6f1fa" stroke="#dbd0ea"/>
+  <text x="620" y="391" font-size="13" font-weight="600" fill="#22182a" text-anchor="middle">What people engaged with tunes tomorrow's tags, Playbook and problems</text>
+
+  <text x="1215" y="418" font-size="11" fill="#9c8fa7" text-anchor="end">Only step 4 needs a person. Nothing public happens without it.</text>
+</svg>

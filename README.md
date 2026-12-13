@@ -2,23 +2,46 @@
 
 **Find the conversations that matter, reply well, and publish on time.**
 
-A free, open-source go-to-market loop for developer products: Claude listens on eight platforms every morning,
-drafts replies and posts, puts everything on one Notion board for a person to approve, publishes what was approved,
-and reports to Slack twice a day.
+A free, open-source go-to-market loop for developer products. Claude does the searching, drafting, publishing and
+reporting; a person decides what gets said.
 
 🌐 **Website:** https://psinglap.github.io/warmgraph/ · 📋 **Notion board:** [notion-template/](notion-template/) ·
-💬 **Slack digest format:** [slack-digest/](slack-digest/) · 🤖 **Routines:** [claude-routines/](claude-routines/) ·
+💬 **Slack digest:** [slack-digest/](slack-digest/) · 🤖 **Routines:** [claude-routines/](claude-routines/) ·
 💻 **Laptop job:** [laptop-job/](laptop-job/)
 
-```
- 1 Listen        2 Find                 3 Draft            4 Approve 👤          5 Publish              6 Report
- Signal tags ──► Live signals ────────► replies + posts ──► Notion board ───────► posting routine ────► Slack digest
- (Notion)        cloud routine +        Claude, following   a person edits,       only "Ready to go      2 messages a day,
-                 laptop job             the Playbook        posts or approves     live" + gate ✅        edited in place
-```
+> **What we believe about GTM**
+> 1. GTM is conveying your positioning as accurately and honestly as possible. No sales skill involved.
+> 2. Credibility is way more important than sales.
+> 3. Put yourself in the other person's shoes and figure out what they want.
+>
+> So posts go out only when the proof (blog, doc, repo) is live, Honest-only tags never pitch, replies help first,
+> benchmarks show where you lose, and a person approves everything public.
 
-Nothing public happens without a person. Replies are posted by hand; posts go out only after someone moves them to
-**Ready to go live**, and only if the blog, doc or repo they link to is already live.
+<p align="center"><img src="docs/assets/loop.svg" alt="Warmgraph loop: 0 Map the market, 1 Listen, 2 Find, 3 Draft, 4 Approve (a person), 5 Publish, 6 Report, and engagement loops back to the tags" width="100%"></p>
+
+## Example: from thousands of repos to one honest blog
+
+<sub>Illustrative: "Acme Vector" and Competitors A–C are made up, and so are the numbers. In a real run every number links to its source.</sub>
+
+Give the app a product website (`acme-vector.example`, an open-source vector database). It:
+
+1. **Searches issues across all public GitHub repos** for the problems users describe: *"slow index rebuild"*
+   2,410 issues (▲ 2.4× since 2024), *"recall drops at scale"* 1,876, *"memory on small boxes"* 1,302.
+2. **Tracks adoption** for 11 competitor repos: stars, 12-month growth, PyPI and npm downloads.
+3. **Collects 23 published benchmarks**, each with the hardware, dataset and settings it was run with:
+
+   | Metric | Competitor A | Competitor B | Competitor C |
+   |---|---|---|---|
+   | p95 query latency, 1M vectors | 4 ms (32 vCPU, in memory) | 9 ms (8 vCPU, disk) | not published |
+   | Recall@10, 10M vectors | 0.95 (HNSW, m=32) | not published | 0.91 (IVF, 4096 lists) |
+   | Rebuild after 1M updates | **not published** | **not published** | **not published** |
+
+4. **Finds the gap:** the fastest-growing complaint is one no vendor measures. Suggested benchmark: rebuild time
+   after 1M updates, all four databases, one 8 vCPU machine, a public repo anyone can rerun.
+5. **Drafts the blog** on the Notion board: *"How long does a vector index take to rebuild after a million updates?
+   We measured four databases on the same machine."* Outline: the problem in users' words with linked issues; the
+   setup; results, **including the two cases where Acme is slower**; how to choose. It stays **Draft**, and its
+   Go-live gate shows ⛔ until the benchmark repo is public.
 
 ---
 
