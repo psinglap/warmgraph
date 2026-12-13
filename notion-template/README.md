@@ -3,10 +3,16 @@
 The Content Hub runs in Notion: one place for every signal, draft, post and number. People work on the boards;
 the [Claude routines](../claude-routines/) and the [laptop job](../laptop-job/) read and write them.
 
-**➡️ Duplicate it:** {{NOTION_TEMPLATE_URL}}
+**➡️ [Open the Warmgraph Content Hub template](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242)**
 
-Open the link and click **Duplicate** (top right). You get your own empty copy with all boards, statuses, formulas
-and the [Playbook](../playbook/) page. Or build it yourself from the schema below.
+How to get your own copy:
+
+1. Open the link above (log in to Notion first).
+2. Click the **Duplicate** icon at the top right of the page.
+3. Pick the workspace to copy it into. You get an empty copy with every board, status, formula and the
+   [Playbook](../playbook/) page.
+
+Or build it yourself from the schema below.
 
 ## What's inside
 

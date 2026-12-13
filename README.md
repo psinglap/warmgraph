@@ -5,7 +5,7 @@
 A free, open-source go-to-market loop for developer products. Claude does the searching, drafting, publishing and
 reporting; a person decides what gets said.
 
-🌐 **Website:** https://psinglap.github.io/warmgraph/ · 📋 **Notion board:** [notion-template/](notion-template/) ·
+🌐 **Website:** https://psinglap.github.io/warmgraph/ · 📋 **Notion template:** [duplicate it](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242) ·
 💬 **Slack digest:** [slack-digest/](slack-digest/) · 🤖 **Routines:** [claude-routines/](claude-routines/) ·
 💻 **Laptop job:** [laptop-job/](laptop-job/)
 
@@ -47,7 +47,7 @@ Give the app a product website (`mozie.app`; for this example, picture it as an 
 
 ## 📋 The Notion board
 
-Duplicate the template, or build it from the schema in [notion-template/](notion-template/README.md).
+[Duplicate the template](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242), or build it from the schema in [notion-template/](notion-template/README.md).
 
 | Board | What's on it | Who writes |
 |---|---|---|
@@ -146,7 +146,7 @@ install steps: [laptop-job/](laptop-job/README.md). What it does, in order:
 
 ## Get started
 
-1. **Duplicate the Notion board** ([notion-template/](notion-template/)), share it with your Notion connection,
+1. **[Duplicate the Notion board](https://psreadingsmartnotes.notion.site/Warmgraph-Content-Hub-99892cda4ba88332aacd01b622f22242)** (setup notes in [notion-template/](notion-template/)), share it with your Notion connection,
    copy the database ids.
 2. **Add 10–20 Signal tags** and edit the **Playbook** with your names and voice.
 3. **Connect your accounts in Composio**: Notion, Slack, Reddit, dev.to, GitHub, Google Analytics, YouTube.
