@@ -56,7 +56,7 @@ edit it, post it yourself, then move it to Engaged.
   • YouTube · Benchmarking vector databases on a laptop (1.2k views) · Reply  add the dataset caveat · draft
 Hacker News: nothing worth engaging today.
 
-💬 Replies on our posts: 2
+💬 Replies on my posts: 2
   • LinkedIn · Benchmark post · 1 unanswered: "did you test with payload indexes?"
   • X · Footprint benchmark · 2 unanswered
 
@@ -66,7 +66,7 @@ Hacker News: nothing worth engaging today.
 👀 Competitor watch: one launch, one pricing post.
   • Competitor A · New managed tier (X, 7 Dec) · cheaper entry plan · 310 likes
   • Competitor B · Blog: "Why we rewrote our storage layer" (blog, 7 Dec)
-  So what for us: their storage post asks the same footprint question we answer; reply on their HN thread.
+  So what for me: their storage post asks the same footprint question I answer; reply on their HN thread.
 
 _Updated 7:14 am: X, LinkedIn and YouTube checked from the laptop._
 Open the Live signals board
