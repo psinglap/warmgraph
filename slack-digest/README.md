@@ -12,14 +12,14 @@ preview-only mode, read the previews for a few days, then switch the routine to 
 Writing rule for every digest: say *posts, conversations, drafts*, never "cards" or "rows". Links to live posts go
 straight to the post; things not live yet link to Notion.
 
-> The examples below use a made-up company ("Acme") and made-up numbers, to show the format only.
+> The examples below use Mozie as the example company, with made-up numbers, to show the format only.
 
 ---
 
 ## 📊 Daily digest (06:00)
 
 ```text
-📊 Acme daily digest · Tue 8 Dec
+📊 Mozie daily digest · Tue 8 Dec
 12,480 social impressions (▲ +1,236 since yesterday) across 41 live posts · 2,310 website page views (▲ +188) ·
 6 posts planned this week, 2 on hold until their blog, docs or repo goes live
 
@@ -33,7 +33,7 @@ straight to the post; things not live yet link to Notion.
 
 ⏳ Up next: 4 scheduled · 3 ready to go live · 5 in review · 1 changes needed · open pipeline
 📈 Top movers: X · Replay demo +540 · LinkedIn · Footprint benchmark +312
-🏆 Top content: blog "Ordering without a global lock" (418 reads) · repo acme-examples (212★)
+🏆 Top content: blog "Ordering without a global lock" (418 reads) · repo mozie-examples (212★)
 👉 Content Hub in Notion: all posts & pipeline · 📡 Live signals
 ```
 
@@ -43,12 +43,12 @@ At 13:00 and 18:00 the *today's posts check* routine rewrites only the 📅 bloc
 ## 📡 Live signals (06:30, then 07:10 from the laptop)
 
 ```text
-📡 Acme live signals · Tue 8 Dec
+📡 Mozie live signals · Tue 8 Dec
 🆕 New today: 5 conversations (searched 38 phrases from 12 Notion tags). Each has a draft reply in Notion:
 edit it, post it yourself, then move it to Engaged.
 
 🔴 High
-  • Reddit · "Anyone tried Acme for edge ingestion?" (14 upvotes, 9 comments) · Reply  answer the footprint question · draft
+  • Reddit · "Anyone tried Mozie for edge ingestion?" (14 upvotes, 9 comments) · Reply  answer the footprint question · draft
 🟡 Medium
   • Stack Overflow · Consumer lag spikes after deploy (3 votes) · Answer  explain rebalance pause · draft
   • GitHub · Exactly-once with retries in the Go client (open issue) · Reply  share the idempotency pattern · draft

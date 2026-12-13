@@ -21,9 +21,9 @@ reporting; a person decides what gets said.
 
 ## Example: from thousands of repos to one honest blog
 
-<sub>Illustrative: "Acme Vector" and Competitors A–C are made up, and so are the numbers. In a real run every number links to its source.</sub>
+<sub>Illustrative: Mozie is the example product; Competitors A–C and all the numbers are made up. In a real run every number links to its source.</sub>
 
-Give the app a product website (`acme-vector.example`, an open-source vector database). It:
+Give the app a product website (`mozie.app`; for this example, picture it as an open-source vector database). It:
 
 1. **Searches issues across all public GitHub repos** for the problems users describe: *"slow index rebuild"*
    2,410 issues (▲ 2.4× since 2024), *"recall drops at scale"* 1,876, *"memory on small boxes"* 1,302.
@@ -40,7 +40,7 @@ Give the app a product website (`acme-vector.example`, an open-source vector dat
    after 1M updates, all four databases, one 8 vCPU machine, a public repo anyone can rerun.
 5. **Drafts the blog** on the Notion board: *"How long does a vector index take to rebuild after a million updates?
    We measured four databases on the same machine."* Outline: the problem in users' words with linked issues; the
-   setup; results, **including the two cases where Acme is slower**; how to choose. It stays **Draft**, and its
+   setup; results, **including the two cases where Mozie is slower**; how to choose. It stays **Draft**, and its
    Go-live gate shows ⛔ until the benchmark repo is public.
 
 ---
@@ -66,18 +66,18 @@ Two messages a day. Later runs **edit the same message** instead of posting new 
 [slack-digest/](slack-digest/README.md).
 
 ```text
-📊 Acme daily digest · Tue 8 Dec                         📡 Acme live signals · Tue 8 Dec
+📊 Mozie daily digest · Tue 8 Dec                         📡 Mozie live signals · Tue 8 Dec
 12,480 social impressions (▲ +1,236) · 41 live posts      🆕 New today: 5 conversations. Each has a draft reply
 🆕 Posted in the last 24 h: 3 posts · X · LinkedIn          in Notion: edit it, post it yourself, move it to Engaged.
 📅 Today's posts                                          🔴 High
-  • 9:00 am · LinkedIn · Footprint benchmark · ✅ posted     • Reddit · "Anyone tried Acme for…" · Reply · draft
+  • 9:00 am · LinkedIn · Footprint benchmark · ✅ posted     • Reddit · "Anyone tried Mozie for…" · Reply · draft
   • 10:00 am · Hacker News · Ask HN · ⏳ by hand · Post now 🟡 Medium
 ⏳ Up next: 4 scheduled · 3 ready · 5 in review             • Stack Overflow · Consumer lag spikes · Answer · draft
 📈 Top movers: X · Replay demo +540                       💬 Replies on our posts: 1 unanswered
 👉 Content Hub in Notion                                   👀 Competitor watch · So what for us: …
                                                           Updated 7:14 am: X, LinkedIn, YouTube checked from the laptop.
 ```
-<sub>Made-up company and numbers, to show the format.</sub>
+<sub>Mozie as the example company, with made-up numbers, to show the format.</sub>
 
 ## 🤖 The Claude routines
 
