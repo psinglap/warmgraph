@@ -40,7 +40,7 @@ Warmgraph is not affiliated with any project named here. The blog is an outline 
 | Board | What's on it | Who writes |
 |---|---|---|
 | **Signal tags** | What to listen for: pain, switching, use cases, tech, moments, mentions of you. Found live from your website URL and your persona; anyone can add more | Auto (from your URL + persona) and people |
-| **Live signals** | Conversations found each morning, each with a draft reply. New → Drafted → Engaged / Skipped | Routine 02, laptop job; people engage |
+| **Live signals** | Conversations found each day, each with a draft reply. New → Drafted → Engaged / Skipped | Routine 02, laptop job; people engage |
 | **🧩 Problems & use cases** | Recurring problems found across signals; Blog / Doc / Code URL are the single source of truth for links | Routine 03; people move the Stage |
 | **Channel Posts** | One card per platform version of a post. Draft → In review → Ready to go live → Published | Claude drafts, people approve, routine 04 publishes |
 | **Problem threads** | Public threads behind each problem, with help-first comment drafts | Routine 03 |
